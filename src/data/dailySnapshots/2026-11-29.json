@@ -1,0 +1,139 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-11-29T09:09:55.919Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "n0de-sudo/Perfect-Rules",
+      "owner": "n0de-sudo",
+      "repo": "Perfect-Rules",
+      "description": "V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。",
+      "githubUrl": "https://github.com/n0de-sudo/Perfect-Rules",
+      "trendshiftUrl": "https://trendshift.io/repositories/230105",
+      "language": "JavaScript",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2026-09-07T10:51:45Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "repo": "demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "githubUrl": "https://github.com/google-gemini/demolab",
+      "trendshiftUrl": "https://trendshift.io/repositories/353510",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-10-20T10:05:59Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "opentrap/opentrap",
+      "owner": "opentrap",
+      "repo": "opentrap",
+      "description": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+      "githubUrl": "https://github.com/opentrap/opentrap",
+      "trendshiftUrl": "https://trendshift.io/repositories/312848",
+      "language": "Java",
+      "topics": [],
+      "dateCreated": "2026-10-19T03:29:08Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "VUILabsAI/Luna-Translator",
+      "owner": "VUILabsAI",
+      "repo": "Luna-Translator",
+      "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "githubUrl": "https://github.com/VUILabsAI/Luna-Translator",
+      "trendshiftUrl": "https://trendshift.io/repositories/379533",
+      "language": "TypeScript",
+      "topics": [
+        "AI translation"
+      ],
+      "dateCreated": "2026-10-28T09:55:27Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "sol1560/Captae",
+      "owner": "sol1560",
+      "repo": "Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "githubUrl": "https://github.com/sol1560/Captae",
+      "trendshiftUrl": "https://trendshift.io/repositories/382919",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-26T17:28:47Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "electricsheephq/lcm-x",
+      "owner": "electricsheephq",
+      "repo": "lcm-x",
+      "description": "Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent.",
+      "githubUrl": "https://github.com/electricsheephq/lcm-x",
+      "trendshiftUrl": "https://trendshift.io/repositories/304953",
+      "language": "Python",
+      "topics": [
+        "AI memory"
+      ],
+      "dateCreated": "2026-08-13T11:38:44Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "Folkbench/folkbench",
+      "owner": "Folkbench",
+      "repo": "folkbench",
+      "description": "AI API 中转站推荐与评测：中转站排行榜、中转站检测、Claude / GPT / Gemini 中转站对比 · AI API relay rankings · Folkbench Switch for Claude Code, Codex & Gemini CLI",
+      "githubUrl": "https://github.com/Folkbench/folkbench",
+      "trendshiftUrl": "https://trendshift.io/repositories/292816",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-10-02T09:50:45Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "trustno1-coder/VIctory-NVIDIA",
+      "owner": "trustno1-coder",
+      "repo": "VIctory-NVIDIA",
+      "description": "VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files.",
+      "githubUrl": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "trendshiftUrl": "https://trendshift.io/repositories/380324",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-25T23:35:29Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "huaotem-bot/GeZi-downloader",
+      "owner": "huaotem-bot",
+      "repo": "GeZi-downloader",
+      "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+      "githubUrl": "https://github.com/huaotem-bot/GeZi-downloader",
+      "trendshiftUrl": "https://trendshift.io/repositories/283094",
+      "language": "C#",
+      "topics": [],
+      "dateCreated": "2026-10-04T07:16:03Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "gelenmedya/rustyfiles",
+      "owner": "gelenmedya",
+      "repo": "rustyfiles",
+      "description": "A fast file manager for Windows that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer alternative written in Rust with GPUI.",
+      "githubUrl": "https://github.com/gelenmedya/rustyfiles",
+      "trendshiftUrl": "https://trendshift.io/repositories/346358",
+      "language": "Rust",
+      "topics": [
+        "File manager"
+      ],
+      "dateCreated": "2026-11-07T19:58:59Z"
+    }
+  ]
+}
