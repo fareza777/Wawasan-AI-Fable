@@ -1,0 +1,138 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-11-30T10:21:33.661Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "melnkakis/openchaos",
+      "owner": "melnkakis",
+      "repo": "openchaos",
+      "description": "The repo where the internet decides what gets merged.",
+      "githubUrl": "https://github.com/melnkakis/openchaos",
+      "trendshiftUrl": "https://trendshift.io/repositories/17653",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-01-05T23:12:59Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "repo": "f-ck_data_brokers",
+      "description": "",
+      "githubUrl": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshiftUrl": "https://trendshift.io/repositories/380888",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-11-26T17:53:07Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "Nwflower/Reims-Go",
+      "owner": "Nwflower",
+      "repo": "Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "githubUrl": "https://github.com/Nwflower/Reims-Go",
+      "trendshiftUrl": "https://trendshift.io/repositories/385884",
+      "language": "Go",
+      "topics": [],
+      "dateCreated": "2026-11-28T10:38:22Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "huaotem-bot/GeZi-downloader",
+      "owner": "huaotem-bot",
+      "repo": "GeZi-downloader",
+      "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+      "githubUrl": "https://github.com/huaotem-bot/GeZi-downloader",
+      "trendshiftUrl": "https://trendshift.io/repositories/283094",
+      "language": "C#",
+      "topics": [],
+      "dateCreated": "2026-10-04T07:16:03Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "CloakHQ/CloakBrowser",
+      "owner": "CloakHQ",
+      "repo": "CloakBrowser",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "githubUrl": "https://github.com/CloakHQ/CloakBrowser",
+      "trendshiftUrl": "https://trendshift.io/repositories/23163",
+      "language": "Python",
+      "topics": [
+        "Browser automation"
+      ],
+      "dateCreated": "2026-02-22T08:09:57Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "Xanerix/guoapp",
+      "owner": "Xanerix",
+      "repo": "guoapp",
+      "description": "Flutter 多端独立影视应用",
+      "githubUrl": "https://github.com/Xanerix/guoapp",
+      "trendshiftUrl": "https://trendshift.io/repositories/298317",
+      "language": "Dart",
+      "topics": [],
+      "dateCreated": "2026-10-02T11:23:34Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "xuchonglang/investing-for-beginners",
+      "owner": "xuchonglang",
+      "repo": "investing-for-beginners",
+      "description": "美股、期权与加密货币知识框架",
+      "githubUrl": "https://github.com/xuchonglang/investing-for-beginners",
+      "trendshiftUrl": "https://trendshift.io/repositories/84086",
+      "topics": [],
+      "dateCreated": "2026-07-03T03:56:00Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "VUILabsAI/Luna-Translator",
+      "owner": "VUILabsAI",
+      "repo": "Luna-Translator",
+      "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "githubUrl": "https://github.com/VUILabsAI/Luna-Translator",
+      "trendshiftUrl": "https://trendshift.io/repositories/379533",
+      "language": "TypeScript",
+      "topics": [
+        "AI translation"
+      ],
+      "dateCreated": "2026-10-28T09:55:27Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "stablyai/orca",
+      "owner": "stablyai",
+      "repo": "orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "githubUrl": "https://github.com/stablyai/orca",
+      "trendshiftUrl": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-03-17T03:28:57Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "nihui/h3-ncnn-vulkan",
+      "owner": "nihui",
+      "repo": "h3-ncnn-vulkan",
+      "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+      "githubUrl": "https://github.com/nihui/h3-ncnn-vulkan",
+      "trendshiftUrl": "https://trendshift.io/repositories/382339",
+      "language": "C++",
+      "topics": [
+        "AI video generation"
+      ],
+      "dateCreated": "2026-11-19T07:55:11Z"
+    }
+  ]
+}
