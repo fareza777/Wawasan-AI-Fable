@@ -1,0 +1,136 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-01T17:54:50.661Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "QuixiAI/nvdriver",
+      "owner": "QuixiAI",
+      "repo": "nvdriver",
+      "description": "",
+      "githubUrl": "https://github.com/QuixiAI/nvdriver",
+      "trendshiftUrl": "https://trendshift.io/repositories/382827",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-27T20:42:34Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "baidu/Unlimited-SVG",
+      "owner": "baidu",
+      "repo": "Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "githubUrl": "https://github.com/baidu/Unlimited-SVG",
+      "trendshiftUrl": "https://trendshift.io/repositories/390540",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-11-25T03:33:15Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "readmet3xt-lab/foxhound",
+      "owner": "readmet3xt-lab",
+      "repo": "foxhound",
+      "description": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+      "githubUrl": "https://github.com/readmet3xt-lab/foxhound",
+      "trendshiftUrl": "https://trendshift.io/repositories/382464",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-26T21:26:45Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "repo": "free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "githubUrl": "https://github.com/Alishahryar1/free-claude-code",
+      "trendshiftUrl": "https://trendshift.io/repositories/22971",
+      "language": "Python",
+      "topics": [
+        "AI coding assistant",
+        "LLM gateway"
+      ],
+      "dateCreated": "2026-01-28T19:02:30Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "Xanerix/guoapp",
+      "owner": "Xanerix",
+      "repo": "guoapp",
+      "description": "Flutter 多端独立影视应用",
+      "githubUrl": "https://github.com/Xanerix/guoapp",
+      "trendshiftUrl": "https://trendshift.io/repositories/298317",
+      "language": "Dart",
+      "topics": [],
+      "dateCreated": "2026-10-02T11:23:34Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "janestreet/agent_skills",
+      "owner": "janestreet",
+      "repo": "agent_skills",
+      "description": "Agent skills",
+      "githubUrl": "https://github.com/janestreet/agent_skills",
+      "trendshiftUrl": "https://trendshift.io/repositories/340099",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-11-03T16:50:21Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "biolend83/tubehaus",
+      "owner": "biolend83",
+      "repo": "tubehaus",
+      "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+      "githubUrl": "https://github.com/biolend83/tubehaus",
+      "trendshiftUrl": "https://trendshift.io/repositories/316405",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-10-18T10:02:50Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "Dpro-at/Girru",
+      "owner": "Dpro-at",
+      "repo": "Girru",
+      "description": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+      "githubUrl": "https://github.com/Dpro-at/Girru",
+      "trendshiftUrl": "https://trendshift.io/repositories/314367",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2025-05-30T09:49:47Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "scottsturrock/open-suite",
+      "owner": "scottsturrock",
+      "repo": "open-suite",
+      "description": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+      "githubUrl": "https://github.com/scottsturrock/open-suite",
+      "trendshiftUrl": "https://trendshift.io/repositories/312848",
+      "language": "Java",
+      "topics": [],
+      "dateCreated": "2026-10-19T03:29:08Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "elkar116/windows-gamepad-xinput-emulator",
+      "owner": "elkar116",
+      "repo": "windows-gamepad-xinput-emulator",
+      "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
+      "githubUrl": "https://github.com/elkar116/windows-gamepad-xinput-emulator",
+      "trendshiftUrl": "https://trendshift.io/repositories/389504",
+      "language": "C#",
+      "topics": [],
+      "dateCreated": "2026-11-29T10:57:52Z"
+    }
+  ]
+}
