@@ -1,0 +1,140 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-02T23:10:13.725Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "QuixiAI/nvdriver",
+      "owner": "QuixiAI",
+      "repo": "nvdriver",
+      "description": "",
+      "githubUrl": "https://github.com/QuixiAI/nvdriver",
+      "trendshiftUrl": "https://trendshift.io/repositories/382827",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-27T20:42:34Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "laravel/rust",
+      "owner": "laravel",
+      "repo": "rust",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "githubUrl": "https://github.com/laravel/rust",
+      "trendshiftUrl": "https://trendshift.io/repositories/392251",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-10-05T12:48:56Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "githubUrl": "https://github.com/VoltAgent/awesome-design-md",
+      "trendshiftUrl": "https://trendshift.io/repositories/25016",
+      "topics": [
+        "AI skills",
+        "Curated list"
+      ],
+      "dateCreated": "2026-03-31T16:37:01Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "baidu/Unlimited-SVG",
+      "owner": "baidu",
+      "repo": "Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "githubUrl": "https://github.com/baidu/Unlimited-SVG",
+      "trendshiftUrl": "https://trendshift.io/repositories/390540",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-11-25T03:33:15Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "margelo/nitro-ui",
+      "owner": "margelo",
+      "repo": "nitro-ui",
+      "description": "Build native iOS and Android apps with React and TypeScript.",
+      "githubUrl": "https://github.com/margelo/nitro-ui",
+      "trendshiftUrl": "https://trendshift.io/repositories/392216",
+      "language": "TypeScript",
+      "topics": [
+        "UI framework"
+      ],
+      "dateCreated": "2026-09-16T18:33:39Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "lobomfz/VIctory-xmem",
+      "owner": "lobomfz",
+      "repo": "VIctory-xmem",
+      "description": "",
+      "githubUrl": "https://github.com/lobomfz/VIctory-xmem",
+      "trendshiftUrl": "https://trendshift.io/repositories/389522",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-28T02:16:43Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "WhiteTowerAI/ohmygame",
+      "owner": "WhiteTowerAI",
+      "repo": "ohmygame",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+      "githubUrl": "https://github.com/WhiteTowerAI/ohmygame",
+      "trendshiftUrl": "https://trendshift.io/repositories/291307",
+      "language": "TypeScript",
+      "topics": [
+        "Game engine"
+      ],
+      "dateCreated": "2026-08-11T02:24:24Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "l0ng-ai/openidea",
+      "owner": "l0ng-ai",
+      "repo": "openidea",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "githubUrl": "https://github.com/l0ng-ai/openidea",
+      "trendshiftUrl": "https://trendshift.io/repositories/316988",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-10-21T12:23:14Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "dickwu/apple-design-skill",
+      "owner": "dickwu",
+      "repo": "apple-design-skill",
+      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "githubUrl": "https://github.com/dickwu/apple-design-skill",
+      "trendshiftUrl": "https://trendshift.io/repositories/226806",
+      "language": "JavaScript",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-02-27T21:02:01Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "deepseek-ai/DeepInfer",
+      "owner": "deepseek-ai",
+      "repo": "DeepInfer",
+      "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "githubUrl": "https://github.com/deepseek-ai/DeepInfer",
+      "trendshiftUrl": "https://trendshift.io/repositories/312526",
+      "language": "Python",
+      "topics": [
+        "LLM inference"
+      ],
+      "dateCreated": "2026-10-16T07:47:23Z"
+    }
+  ]
+}
