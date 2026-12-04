@@ -1,0 +1,137 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-04T02:23:51.977Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "GTA-VI-Port-Download/.github",
+      "owner": "GTA-VI-Port-Download",
+      "repo": ".github",
+      "description": "Grand Theft Auto VI takes players to Leonida, a fictional state inspired by Florida, where sun-soaked coastlines meet crowded streets and a dangerous criminal underworld.",
+      "githubUrl": "https://github.com/GTA-VI-Port-Download/.github",
+      "trendshiftUrl": "https://trendshift.io/repositories/395127",
+      "topics": [],
+      "dateCreated": "2026-12-03T11:56:50Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "wrong-nebula/forma",
+      "owner": "wrong-nebula",
+      "repo": "forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "githubUrl": "https://github.com/wrong-nebula/forma",
+      "trendshiftUrl": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-02T18:09:07Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "RX-003/g1-multiline-research",
+      "owner": "RX-003",
+      "repo": "g1-multiline-research",
+      "description": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
+      "githubUrl": "https://github.com/RX-003/g1-multiline-research",
+      "trendshiftUrl": "https://trendshift.io/repositories/395431",
+      "language": "Shell",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-12-03T15:07:52Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "luka0x12/Lyra",
+      "owner": "luka0x12",
+      "repo": "Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "githubUrl": "https://github.com/luka0x12/Lyra",
+      "trendshiftUrl": "https://trendshift.io/repositories/394017",
+      "language": "Python",
+      "topics": [
+        "LLM training"
+      ],
+      "dateCreated": "2026-12-02T20:52:39Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "MiniMax-AI/MiniMax-M4",
+      "owner": "MiniMax-AI",
+      "repo": "MiniMax-M4",
+      "description": "",
+      "githubUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "trendshiftUrl": "https://trendshift.io/repositories/394523",
+      "topics": [],
+      "dateCreated": "2026-12-03T07:05:26Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "dexterchock/101movies",
+      "owner": "dexterchock",
+      "repo": "101movies",
+      "description": "High-definition movie and TV streaming web app with smart TV remote navigation, TMDB metadata, and Cloudflare Pages Functions.",
+      "githubUrl": "https://github.com/dexterchock/101movies",
+      "trendshiftUrl": "https://trendshift.io/repositories/393453",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-07-04T21:05:58Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "cullenwebber/wordpress-rust",
+      "owner": "cullenwebber",
+      "repo": "wordpress-rust",
+      "description": "Native Rust rewrite of WordPress 7.1.4. Single binary, zero PHP, MySQL/PostgreSQL/SQLite, 155k+ cached req/s, 10.7x less RAM.",
+      "githubUrl": "https://github.com/cullenwebber/wordpress-rust",
+      "trendshiftUrl": "https://trendshift.io/repositories/395522",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-15T13:31:16Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "wy51ai/edulab",
+      "owner": "wy51ai",
+      "repo": "edulab",
+      "description": "",
+      "githubUrl": "https://github.com/wy51ai/edulab",
+      "trendshiftUrl": "https://trendshift.io/repositories/47822",
+      "language": "JavaScript",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-06-04T07:02:45Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "stablyai/orca",
+      "owner": "stablyai",
+      "repo": "orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "githubUrl": "https://github.com/stablyai/orca",
+      "trendshiftUrl": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-03-17T03:28:57Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "Albert-Weasker/niubigeo",
+      "owner": "Albert-Weasker",
+      "repo": "niubigeo",
+      "description": "Open-source AI brand visibility and competitor reports. Official website: https://niubigeo.ai/ | Paid services: AI testing by real people and GEO optimization. Pricing: https://niubigeo.ai/pricing",
+      "githubUrl": "https://github.com/Albert-Weasker/niubigeo",
+      "trendshiftUrl": "https://trendshift.io/repositories/212064",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-09-03T15:55:54Z"
+    }
+  ]
+}
