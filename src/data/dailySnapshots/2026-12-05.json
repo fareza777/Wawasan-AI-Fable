@@ -1,0 +1,132 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-05T09:37:04.455Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "MisaZhu/ewokos",
+      "owner": "MisaZhu",
+      "repo": "ewokos",
+      "description": "A microkernel os for ARM, well ported on Raspberry Pi(s)",
+      "githubUrl": "https://github.com/MisaZhu/ewokos",
+      "trendshiftUrl": "https://trendshift.io/repositories/115694",
+      "language": "C",
+      "topics": [],
+      "dateCreated": "2018-02-18T13:23:13Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "RinDig/icm-architect",
+      "owner": "RinDig",
+      "repo": "icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "githubUrl": "https://github.com/RinDig/icm-architect",
+      "trendshiftUrl": "https://trendshift.io/repositories/87490",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-07-18T14:11:04Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "keklick1337/silent-hill-pc",
+      "owner": "keklick1337",
+      "repo": "silent-hill-pc",
+      "description": "A from-scratch engine that plays Silent Hill",
+      "githubUrl": "https://github.com/keklick1337/silent-hill-pc",
+      "trendshiftUrl": "https://trendshift.io/repositories/380226",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-11-23T21:49:29Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "openai/mcpfs",
+      "owner": "openai",
+      "repo": "mcpfs",
+      "description": "MCP Filesystem Tools",
+      "githubUrl": "https://github.com/openai/mcpfs",
+      "trendshiftUrl": "https://trendshift.io/repositories/392590",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-01T22:52:12Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "thesysdev/openui",
+      "owner": "thesysdev",
+      "repo": "openui",
+      "description": "The Open Standard for Generative UI",
+      "githubUrl": "https://github.com/thesysdev/openui",
+      "trendshiftUrl": "https://trendshift.io/repositories/22357",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2024-12-02T10:40:06Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "seeARMS/keystone",
+      "owner": "seeARMS",
+      "repo": "keystone",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "githubUrl": "https://github.com/seeARMS/keystone",
+      "trendshiftUrl": "https://trendshift.io/repositories/395872",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-12-01T19:40:17Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "wrong-nebula/forma",
+      "owner": "wrong-nebula",
+      "repo": "forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "githubUrl": "https://github.com/wrong-nebula/forma",
+      "trendshiftUrl": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-02T18:09:07Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "hyscaler/HyScribe",
+      "owner": "hyscaler",
+      "repo": "HyScribe",
+      "description": "A Rust drop-in replacement for WordPress",
+      "githubUrl": "https://github.com/hyscaler/HyScribe",
+      "trendshiftUrl": "https://trendshift.io/repositories/394450",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-25T04:28:31Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "VUILabsAI/Luna-Translator",
+      "owner": "VUILabsAI",
+      "repo": "Luna-Translator",
+      "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "githubUrl": "https://github.com/VUILabsAI/Luna-Translator",
+      "trendshiftUrl": "https://trendshift.io/repositories/379533",
+      "language": "TypeScript",
+      "topics": [
+        "AI translation"
+      ],
+      "dateCreated": "2026-10-28T09:55:27Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "Infisical/infisical",
+      "owner": "Infisical",
+      "repo": "infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "githubUrl": "https://github.com/Infisical/infisical",
+      "trendshiftUrl": "https://trendshift.io/repositories/4044",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2022-08-05T13:50:00Z"
+    }
+  ]
+}
