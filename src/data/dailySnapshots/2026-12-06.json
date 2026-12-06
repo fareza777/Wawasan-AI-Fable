@@ -1,0 +1,141 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-06T09:16:31.697Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "gamingwithhomie/larp",
+      "owner": "gamingwithhomie",
+      "repo": "larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "githubUrl": "https://github.com/gamingwithhomie/larp",
+      "trendshiftUrl": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "topics": [],
+      "dateCreated": "2026-12-05T11:09:19Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "xerj-org/xerj",
+      "owner": "xerj-org",
+      "repo": "xerj",
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "githubUrl": "https://github.com/xerj-org/xerj",
+      "trendshiftUrl": "https://trendshift.io/repositories/116361",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-06-30T04:32:45Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "superdurable/dex",
+      "owner": "superdurable",
+      "repo": "dex",
+      "description": "Durable Execution(D-EX). No Replay, Zero Dependencies. Forked from iWF of IndeedEng by the creator.",
+      "githubUrl": "https://github.com/superdurable/dex",
+      "trendshiftUrl": "https://trendshift.io/repositories/244986",
+      "language": "Rust",
+      "topics": [
+        "Workflow automation"
+      ],
+      "dateCreated": "2023-09-07T16:37:07Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "open-embodied/deephand",
+      "owner": "open-embodied",
+      "repo": "deephand",
+      "description": "DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源",
+      "githubUrl": "https://github.com/open-embodied/deephand",
+      "trendshiftUrl": "https://trendshift.io/repositories/397434",
+      "language": "Python",
+      "topics": [
+        "Robotics"
+      ],
+      "dateCreated": "2026-11-25T10:11:36Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "Ray-lea/Argus",
+      "owner": "Ray-lea",
+      "repo": "Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "githubUrl": "https://github.com/Ray-lea/Argus",
+      "trendshiftUrl": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-10-12T12:11:07Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "open-embodied/open-embodied",
+      "owner": "open-embodied",
+      "repo": "open-embodied",
+      "description": "open-embodied The open source robot system for embodied time",
+      "githubUrl": "https://github.com/open-embodied/open-embodied",
+      "trendshiftUrl": "https://trendshift.io/repositories/328127",
+      "language": "Python",
+      "topics": [
+        "Embedded",
+        "Robotics"
+      ],
+      "dateCreated": "2025-04-18T09:20:00Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "openai/mcpfs",
+      "owner": "openai",
+      "repo": "mcpfs",
+      "description": "MCP Filesystem Tools",
+      "githubUrl": "https://github.com/openai/mcpfs",
+      "trendshiftUrl": "https://trendshift.io/repositories/392590",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-01T22:52:12Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "bilalgursen/liquid-glass",
+      "owner": "bilalgursen",
+      "repo": "liquid-glass",
+      "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+      "githubUrl": "https://github.com/bilalgursen/liquid-glass",
+      "trendshiftUrl": "https://trendshift.io/repositories/373023",
+      "language": "TypeScript",
+      "topics": [
+        "UI components"
+      ],
+      "dateCreated": "2026-10-29T23:55:02Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "ZiChuanLan/freebie-radar",
+      "owner": "ZiChuanLan",
+      "repo": "freebie-radar",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "githubUrl": "https://github.com/ZiChuanLan/freebie-radar",
+      "trendshiftUrl": "https://trendshift.io/repositories/356297",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-11-12T09:08:11Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "zheznanohana/nekodrop",
+      "owner": "zheznanohana",
+      "repo": "nekodrop",
+      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+      "githubUrl": "https://github.com/zheznanohana/nekodrop",
+      "trendshiftUrl": "https://trendshift.io/repositories/374013",
+      "language": "C++",
+      "topics": [
+        "File sharing"
+      ],
+      "dateCreated": "2026-11-17T00:12:03Z"
+    }
+  ]
+}
