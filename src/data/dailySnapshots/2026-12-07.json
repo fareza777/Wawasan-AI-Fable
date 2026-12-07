@@ -1,0 +1,140 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-07T10:20:00.704Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "repo": "Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "githubUrl": "https://github.com/Niko1221/Strata",
+      "trendshiftUrl": "https://trendshift.io/repositories/259708",
+      "language": "C++",
+      "topics": [
+        "LLM inference"
+      ],
+      "dateCreated": "2026-09-24T16:40:20Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "larpcity/larp",
+      "owner": "larpcity",
+      "repo": "larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "githubUrl": "https://github.com/larpcity/larp",
+      "trendshiftUrl": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "topics": [],
+      "dateCreated": "2026-12-05T11:09:19Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "repo": "Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "githubUrl": "https://github.com/HKUDS/Game-Anything",
+      "trendshiftUrl": "https://trendshift.io/repositories/399204",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-06T05:12:35Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "lukasz-madon/awesome-remote-job",
+      "owner": "lukasz-madon",
+      "repo": "awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "githubUrl": "https://github.com/lukasz-madon/awesome-remote-job",
+      "trendshiftUrl": "https://trendshift.io/repositories/11914",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2015-01-02T00:31:34Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshiftUrl": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "topics": [],
+      "dateCreated": "2026-10-11T04:00:54Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "TomorrowX6/AliceHub",
+      "owner": "TomorrowX6",
+      "repo": "AliceHub",
+      "description": "AliceSoft System 1–4 多平台原生启动器",
+      "githubUrl": "https://github.com/TomorrowX6/AliceHub",
+      "trendshiftUrl": "https://trendshift.io/repositories/380483",
+      "language": "C",
+      "topics": [],
+      "dateCreated": "2026-11-08T15:29:03Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "microsoft/FreeHand",
+      "owner": "microsoft",
+      "repo": "FreeHand",
+      "description": "",
+      "githubUrl": "https://github.com/microsoft/FreeHand",
+      "trendshiftUrl": "https://trendshift.io/repositories/392718",
+      "language": "Python",
+      "topics": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-11-17T09:07:41Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "MiniMax-AI/MFlashKV",
+      "owner": "MiniMax-AI",
+      "repo": "MFlashKV",
+      "description": "",
+      "githubUrl": "https://github.com/MiniMax-AI/MFlashKV",
+      "trendshiftUrl": "https://trendshift.io/repositories/400003",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-12-05T06:13:39Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "datawhalechina/how-agentic",
+      "owner": "datawhalechina",
+      "repo": "how-agentic",
+      "description": "📚 《从零开始设计智能体》",
+      "githubUrl": "https://github.com/datawhalechina/how-agentic",
+      "trendshiftUrl": "https://trendshift.io/repositories/399452",
+      "language": "Python",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-12-04T11:00:47Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "xikhar/pixelcore",
+      "owner": "xikhar",
+      "repo": "pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "githubUrl": "https://github.com/xikhar/pixelcore",
+      "trendshiftUrl": "https://trendshift.io/repositories/395802",
+      "language": "JavaScript",
+      "topics": [
+        "Game engine"
+      ],
+      "dateCreated": "2026-12-04T00:52:37Z"
+    }
+  ]
+}
