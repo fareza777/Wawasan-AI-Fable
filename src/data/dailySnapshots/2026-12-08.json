@@ -1,0 +1,136 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-08T12:12:08.433Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "andrew-babo/muse4ai",
+      "owner": "andrew-babo",
+      "repo": "muse4ai",
+      "description": "Muse4AI — let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth.",
+      "githubUrl": "https://github.com/andrew-babo/muse4ai",
+      "trendshiftUrl": "https://trendshift.io/repositories/336510",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-11-03T17:45:18Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "microsoft/FreeHand",
+      "owner": "microsoft",
+      "repo": "FreeHand",
+      "description": "",
+      "githubUrl": "https://github.com/microsoft/FreeHand",
+      "trendshiftUrl": "https://trendshift.io/repositories/392718",
+      "language": "Python",
+      "topics": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-11-17T09:07:41Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "repo": "Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "githubUrl": "https://github.com/HKUDS/Game-Anything",
+      "trendshiftUrl": "https://trendshift.io/repositories/399204",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-06T05:12:35Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshiftUrl": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "topics": [],
+      "dateCreated": "2026-10-11T04:00:54Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "MiniMax-AI/MFlashKV",
+      "owner": "MiniMax-AI",
+      "repo": "MFlashKV",
+      "description": "",
+      "githubUrl": "https://github.com/MiniMax-AI/MFlashKV",
+      "trendshiftUrl": "https://trendshift.io/repositories/400003",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-12-05T06:13:39Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "lukasz-madon/awesome-remote-job",
+      "owner": "lukasz-madon",
+      "repo": "awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "githubUrl": "https://github.com/lukasz-madon/awesome-remote-job",
+      "trendshiftUrl": "https://trendshift.io/repositories/11914",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2015-01-02T00:31:34Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "githubUrl": "https://github.com/magnitudedev/magnitude",
+      "trendshiftUrl": "https://trendshift.io/repositories/79752",
+      "language": "Rust",
+      "topics": [
+        "LLM inference"
+      ],
+      "dateCreated": "2026-06-12T09:06:26Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "larpcity/larp",
+      "owner": "larpcity",
+      "repo": "larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "githubUrl": "https://github.com/larpcity/larp",
+      "trendshiftUrl": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "topics": [],
+      "dateCreated": "2026-12-05T11:09:19Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "flectar/mail",
+      "owner": "flectar",
+      "repo": "mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "githubUrl": "https://github.com/flectar/mail",
+      "trendshiftUrl": "https://trendshift.io/repositories/218031",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-09-03T00:12:32Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "sai2fast/zword",
+      "owner": "sai2fast",
+      "repo": "zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "githubUrl": "https://github.com/sai2fast/zword",
+      "trendshiftUrl": "https://trendshift.io/repositories/400445",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-07T06:58:03Z"
+    }
+  ]
+}
