@@ -1,0 +1,143 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-09T13:21:51.800Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "RitOnchain/awesome-claude-trading",
+      "owner": "RitOnchain",
+      "repo": "awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "githubUrl": "https://github.com/RitOnchain/awesome-claude-trading",
+      "trendshiftUrl": "https://trendshift.io/repositories/403809",
+      "language": "Python",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-12-08T10:52:45Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "AgenticOrgLab/ExecOrchestra",
+      "owner": "AgenticOrgLab",
+      "repo": "ExecOrchestra",
+      "description": "Heterogeneous Resource Routing and Orchestration",
+      "githubUrl": "https://github.com/AgenticOrgLab/ExecOrchestra",
+      "trendshiftUrl": "https://trendshift.io/repositories/364549",
+      "language": "Python",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-11-12T12:19:20Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "google/anneal",
+      "owner": "google",
+      "repo": "anneal",
+      "description": "Formal verification for Rust programs in Lean 4",
+      "githubUrl": "https://github.com/google/anneal",
+      "trendshiftUrl": "https://trendshift.io/repositories/403813",
+      "language": "Lean",
+      "topics": [],
+      "dateCreated": "2026-11-24T18:24:40Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "mrnote-ai/MRNote",
+      "owner": "mrnote-ai",
+      "repo": "MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "githubUrl": "https://github.com/mrnote-ai/MRNote",
+      "trendshiftUrl": "https://trendshift.io/repositories/400981",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-12-02T12:46:30Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "githubUrl": "https://github.com/magnitudedev/magnitude",
+      "trendshiftUrl": "https://trendshift.io/repositories/79752",
+      "language": "Rust",
+      "topics": [
+        "LLM inference"
+      ],
+      "dateCreated": "2026-06-12T09:06:26Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "Koimsurai/Arke",
+      "owner": "Koimsurai",
+      "repo": "Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "githubUrl": "https://github.com/Koimsurai/Arke",
+      "trendshiftUrl": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "topics": [
+        "File manager"
+      ],
+      "dateCreated": "2026-11-08T17:57:47Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "stablyai/orca",
+      "owner": "stablyai",
+      "repo": "orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "githubUrl": "https://github.com/stablyai/orca",
+      "trendshiftUrl": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-03-17T03:28:57Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "larpcity/larp",
+      "owner": "larpcity",
+      "repo": "larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "githubUrl": "https://github.com/larpcity/larp",
+      "trendshiftUrl": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "topics": [],
+      "dateCreated": "2026-12-05T11:09:19Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "Ray-lea/Argus",
+      "owner": "Ray-lea",
+      "repo": "Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "githubUrl": "https://github.com/Ray-lea/Argus",
+      "trendshiftUrl": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-10-12T12:11:07Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "rohitg00/ai-engineering-from-scratch",
+      "owner": "rohitg00",
+      "repo": "ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "githubUrl": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "trendshiftUrl": "https://trendshift.io/repositories/24667",
+      "language": "Python",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-03-18T18:38:02Z"
+    }
+  ]
+}
