@@ -1,0 +1,139 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-10T15:47:02.093Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "tiann/iDroid",
+      "owner": "tiann",
+      "repo": "iDroid",
+      "description": "",
+      "githubUrl": "https://github.com/tiann/iDroid",
+      "trendshiftUrl": "https://trendshift.io/repositories/405157",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-12-09T12:52:57Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "bilalgursen/liquid-glass",
+      "owner": "bilalgursen",
+      "repo": "liquid-glass",
+      "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+      "githubUrl": "https://github.com/bilalgursen/liquid-glass",
+      "trendshiftUrl": "https://trendshift.io/repositories/373023",
+      "language": "TypeScript",
+      "topics": [
+        "UI components"
+      ],
+      "dateCreated": "2026-10-29T23:55:02Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "repo": "dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshiftUrl": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "topics": [
+        "AI chat"
+      ],
+      "dateCreated": "2026-10-25T08:09:52Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "Ray-lea/Argus",
+      "owner": "Ray-lea",
+      "repo": "Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "githubUrl": "https://github.com/Ray-lea/Argus",
+      "trendshiftUrl": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-10-12T12:11:07Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "XiaomingX/ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "repo": "ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "githubUrl": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "trendshiftUrl": "https://trendshift.io/repositories/51662",
+      "language": "CSS",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2024-11-12T09:39:58Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "Misakago/langcore-live2d-studio",
+      "owner": "Misakago",
+      "repo": "langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "githubUrl": "https://github.com/Misakago/langcore-live2d-studio",
+      "trendshiftUrl": "https://trendshift.io/repositories/404940",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-09T12:17:22Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "zed-industries/gpui",
+      "owner": "zed-industries",
+      "repo": "gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "githubUrl": "https://github.com/zed-industries/gpui",
+      "trendshiftUrl": "https://trendshift.io/repositories/375054",
+      "topics": [],
+      "dateCreated": "2022-06-20T19:43:39Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "githubUrl": "https://github.com/magnitudedev/magnitude",
+      "trendshiftUrl": "https://trendshift.io/repositories/79752",
+      "language": "Rust",
+      "topics": [
+        "LLM inference"
+      ],
+      "dateCreated": "2026-06-12T09:06:26Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "githubUrl": "https://github.com/langbot-app/LangBot",
+      "trendshiftUrl": "https://trendshift.io/repositories/15848",
+      "language": "Python",
+      "topics": [
+        "Messaging bot"
+      ],
+      "dateCreated": "2022-12-07T08:48:02Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "Eynnzerr/TelemetryCleaner",
+      "owner": "Eynnzerr",
+      "repo": "TelemetryCleaner",
+      "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+      "githubUrl": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "trendshiftUrl": "https://trendshift.io/repositories/352520",
+      "language": "Kotlin",
+      "topics": [],
+      "dateCreated": "2026-11-11T06:25:10Z"
+    }
+  ]
+}
