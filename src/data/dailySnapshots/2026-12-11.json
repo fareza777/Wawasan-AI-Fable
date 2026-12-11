@@ -1,0 +1,137 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-11T16:57:20.620Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "repo": "all-uncensored-ai",
+      "description": "One command picks the strongest uncensored AI model your computer can run, then installs and tunes it in Ollama so you can chat offline.",
+      "githubUrl": "https://github.com/51bodila/all-uncensored-ai",
+      "trendshiftUrl": "https://trendshift.io/repositories/408521",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-12-10T16:25:28Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "tiann/iDroid",
+      "owner": "tiann",
+      "repo": "iDroid",
+      "description": "",
+      "githubUrl": "https://github.com/tiann/iDroid",
+      "trendshiftUrl": "https://trendshift.io/repositories/405157",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-12-09T12:52:57Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshiftUrl": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "topics": [],
+      "dateCreated": "2026-10-11T04:00:54Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "skuza-oss/vodka",
+      "owner": "skuza-oss",
+      "repo": "vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "githubUrl": "https://github.com/skuza-oss/vodka",
+      "trendshiftUrl": "https://trendshift.io/repositories/405394",
+      "language": "HLSL",
+      "topics": [],
+      "dateCreated": "2026-12-06T21:12:44Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "repo": "dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshiftUrl": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "topics": [
+        "AI chat"
+      ],
+      "dateCreated": "2026-10-25T08:09:52Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "RitOnchain/awesome-free-ai-apis",
+      "owner": "RitOnchain",
+      "repo": "awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "githubUrl": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "trendshiftUrl": "https://trendshift.io/repositories/408497",
+      "language": "Python",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2026-12-10T15:21:20Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "Koimsurai/Arke",
+      "owner": "Koimsurai",
+      "repo": "Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "githubUrl": "https://github.com/Koimsurai/Arke",
+      "trendshiftUrl": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "topics": [
+        "File manager"
+      ],
+      "dateCreated": "2026-11-08T17:57:47Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "anshpay/simbox",
+      "owner": "anshpay",
+      "repo": "simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "githubUrl": "https://github.com/anshpay/simbox",
+      "trendshiftUrl": "https://trendshift.io/repositories/408807",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-12-08T11:49:20Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "githubUrl": "https://github.com/langbot-app/LangBot",
+      "trendshiftUrl": "https://trendshift.io/repositories/15848",
+      "language": "Python",
+      "topics": [
+        "Messaging bot"
+      ],
+      "dateCreated": "2022-12-07T08:48:02Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "QwenLM/Qwen-SVG",
+      "owner": "QwenLM",
+      "repo": "Qwen-SVG",
+      "description": "",
+      "githubUrl": "https://github.com/QwenLM/Qwen-SVG",
+      "trendshiftUrl": "https://trendshift.io/repositories/407003",
+      "topics": [],
+      "dateCreated": "2026-12-08T14:10:15Z"
+    }
+  ]
+}
