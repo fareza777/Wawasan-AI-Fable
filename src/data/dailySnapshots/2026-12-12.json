@@ -1,0 +1,141 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-12T15:55:51.421Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "skuza-oss/vodka",
+      "owner": "skuza-oss",
+      "repo": "vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "githubUrl": "https://github.com/skuza-oss/vodka",
+      "trendshiftUrl": "https://trendshift.io/repositories/405394",
+      "language": "HLSL",
+      "topics": [],
+      "dateCreated": "2026-12-06T21:12:44Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "repo": "dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshiftUrl": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "topics": [
+        "AI chat"
+      ],
+      "dateCreated": "2026-10-25T08:09:52Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "h4ckf0r0day/obscura",
+      "owner": "h4ckf0r0day",
+      "repo": "obscura",
+      "description": "The headless browser for AI agents and web scraping",
+      "githubUrl": "https://github.com/h4ckf0r0day/obscura",
+      "trendshiftUrl": "https://trendshift.io/repositories/25837",
+      "language": "Rust",
+      "topics": [
+        "Browser automation"
+      ],
+      "dateCreated": "2026-04-13T10:31:41Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "mksglu/context-mode",
+      "owner": "mksglu",
+      "repo": "context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "githubUrl": "https://github.com/mksglu/context-mode",
+      "trendshiftUrl": "https://trendshift.io/repositories/24012",
+      "language": "JavaScript",
+      "topics": [
+        "AI coding assistant",
+        "MCP"
+      ],
+      "dateCreated": "2026-02-23T05:56:28Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshiftUrl": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "topics": [],
+      "dateCreated": "2026-10-11T04:00:54Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "tiann/iDroid",
+      "owner": "tiann",
+      "repo": "iDroid",
+      "description": "",
+      "githubUrl": "https://github.com/tiann/iDroid",
+      "trendshiftUrl": "https://trendshift.io/repositories/405157",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-12-09T12:52:57Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "repo": "ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "githubUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshiftUrl": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "topics": [
+        "Audio production"
+      ],
+      "dateCreated": "2026-12-11T04:21:45Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "gelenmedya/rustyfiles",
+      "owner": "gelenmedya",
+      "repo": "rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "githubUrl": "https://github.com/gelenmedya/rustyfiles",
+      "trendshiftUrl": "https://trendshift.io/repositories/346358",
+      "language": "Rust",
+      "topics": [
+        "File manager"
+      ],
+      "dateCreated": "2026-11-07T19:58:59Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "51bodila/awesome-chatgpt-trading",
+      "owner": "51bodila",
+      "repo": "awesome-chatgpt-trading",
+      "description": "",
+      "githubUrl": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "trendshiftUrl": "https://trendshift.io/repositories/410777",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-12-11T21:31:11Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "anshpay/simbox",
+      "owner": "anshpay",
+      "repo": "simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "githubUrl": "https://github.com/anshpay/simbox",
+      "trendshiftUrl": "https://trendshift.io/repositories/408807",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-12-08T11:49:20Z"
+    }
+  ]
+}
