@@ -1,0 +1,136 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-13T14:51:35.415Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "githubUrl": "https://github.com/heygen-com/hyperframes",
+      "trendshiftUrl": "https://trendshift.io/repositories/26131",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-03-10T01:51:06Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "rokartur/rscode",
+      "owner": "rokartur",
+      "repo": "rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "githubUrl": "https://github.com/rokartur/rscode",
+      "trendshiftUrl": "https://trendshift.io/repositories/392906",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-25T10:08:13Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "wrong-nebula/sculta",
+      "owner": "wrong-nebula",
+      "repo": "sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "githubUrl": "https://github.com/wrong-nebula/sculta",
+      "trendshiftUrl": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-02T18:09:07Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "skuza-oss/vodka",
+      "owner": "skuza-oss",
+      "repo": "vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "githubUrl": "https://github.com/skuza-oss/vodka",
+      "trendshiftUrl": "https://trendshift.io/repositories/405394",
+      "language": "HLSL",
+      "topics": [],
+      "dateCreated": "2026-12-06T21:12:44Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "repo": "dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshiftUrl": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "topics": [
+        "AI chat"
+      ],
+      "dateCreated": "2026-10-25T08:09:52Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshiftUrl": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "topics": [],
+      "dateCreated": "2026-10-11T04:00:54Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "Ray-lea/Argus",
+      "owner": "Ray-lea",
+      "repo": "Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "githubUrl": "https://github.com/Ray-lea/Argus",
+      "trendshiftUrl": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-10-12T12:11:07Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "openai/math",
+      "owner": "openai",
+      "repo": "math",
+      "description": "",
+      "githubUrl": "https://github.com/openai/math",
+      "trendshiftUrl": "https://trendshift.io/repositories/286672",
+      "language": "Lean",
+      "topics": [],
+      "dateCreated": "2026-10-06T21:47:02Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "VUILabsAI/Luna-Translator",
+      "owner": "VUILabsAI",
+      "repo": "Luna-Translator",
+      "description": "Open-source real-time speech-to-speech translator & live translate app (Web, iOS, macOS, Android) with live bilingual captions & translated audio. Self-host via Docker (BYOK OpenAI Realtime, Gemini Live or Luna API).",
+      "githubUrl": "https://github.com/VUILabsAI/Luna-Translator",
+      "trendshiftUrl": "https://trendshift.io/repositories/379533",
+      "language": "TypeScript",
+      "topics": [
+        "AI translation"
+      ],
+      "dateCreated": "2026-10-28T09:55:27Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "repo": "ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "githubUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshiftUrl": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "topics": [
+        "Audio production"
+      ],
+      "dateCreated": "2026-12-11T04:21:45Z"
+    }
+  ]
+}
