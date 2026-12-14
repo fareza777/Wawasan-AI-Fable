@@ -1,0 +1,138 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-14T16:10:04.876Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "LewisOrton/tailremote",
+      "owner": "LewisOrton",
+      "repo": "tailremote",
+      "description": "0.5 MB native remote desktop host for macOS & Windows over Tailscale, LAN, or WireGuard. View in any browser, no client app.",
+      "githubUrl": "https://github.com/LewisOrton/tailremote",
+      "trendshiftUrl": "https://trendshift.io/repositories/400914",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-12-02T11:33:28Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "rokartur/rscode",
+      "owner": "rokartur",
+      "repo": "rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "githubUrl": "https://github.com/rokartur/rscode",
+      "trendshiftUrl": "https://trendshift.io/repositories/392906",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-25T10:08:13Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshiftUrl": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "topics": [],
+      "dateCreated": "2026-10-11T04:00:54Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "githubUrl": "https://github.com/BitterSecurity/Decepticon",
+      "trendshiftUrl": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "topics": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "dateCreated": "2025-06-06T12:55:02Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "clipy-recorder/clipy",
+      "owner": "clipy-recorder",
+      "repo": "clipy",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "githubUrl": "https://github.com/clipy-recorder/clipy",
+      "trendshiftUrl": "https://trendshift.io/repositories/381120",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-22T16:08:49Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "repo": "f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "githubUrl": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshiftUrl": "https://trendshift.io/repositories/380888",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-11-26T17:53:07Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "wide-trace/open-higgsfield",
+      "owner": "wide-trace",
+      "repo": "open-higgsfield",
+      "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+      "githubUrl": "https://github.com/wide-trace/open-higgsfield",
+      "trendshiftUrl": "https://trendshift.io/repositories/188320",
+      "language": "TypeScript",
+      "topics": [
+        "AI image generation"
+      ],
+      "dateCreated": "2026-08-26T06:09:58Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "wrong-nebula/sculta",
+      "owner": "wrong-nebula",
+      "repo": "sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "githubUrl": "https://github.com/wrong-nebula/sculta",
+      "trendshiftUrl": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-02T18:09:07Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "mksglu/context-mode",
+      "owner": "mksglu",
+      "repo": "context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "githubUrl": "https://github.com/mksglu/context-mode",
+      "trendshiftUrl": "https://trendshift.io/repositories/24012",
+      "language": "JavaScript",
+      "topics": [
+        "AI coding assistant",
+        "MCP"
+      ],
+      "dateCreated": "2026-02-23T05:56:28Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "githubUrl": "https://github.com/heygen-com/hyperframes",
+      "trendshiftUrl": "https://trendshift.io/repositories/26131",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-03-10T01:51:06Z"
+    }
+  ]
+}
