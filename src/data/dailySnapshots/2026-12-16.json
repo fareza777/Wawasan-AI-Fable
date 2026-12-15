@@ -1,0 +1,137 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-15T20:45:40.177Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "repo": "freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "githubUrl": "https://github.com/walidboulanouar/freefall",
+      "trendshiftUrl": "https://trendshift.io/repositories/415914",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-12-15T00:03:35Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "githubUrl": "https://github.com/heygen-com/hyperframes",
+      "trendshiftUrl": "https://trendshift.io/repositories/26131",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-03-10T01:51:06Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "LewisOrton/tailremote",
+      "owner": "LewisOrton",
+      "repo": "tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "githubUrl": "https://github.com/LewisOrton/tailremote",
+      "trendshiftUrl": "https://trendshift.io/repositories/400914",
+      "language": "C",
+      "topics": [],
+      "dateCreated": "2026-12-02T11:33:28Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "rokartur/rscode",
+      "owner": "rokartur",
+      "repo": "rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "githubUrl": "https://github.com/rokartur/rscode",
+      "trendshiftUrl": "https://trendshift.io/repositories/392906",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-25T10:08:13Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "githubUrl": "https://github.com/BitterSecurity/Decepticon",
+      "trendshiftUrl": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "topics": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "dateCreated": "2025-06-06T12:55:02Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshiftUrl": "https://trendshift.io/repositories/358739",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-10-11T04:00:54Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "doorlessai/explainer-video",
+      "owner": "doorlessai",
+      "repo": "explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "githubUrl": "https://github.com/doorlessai/explainer-video",
+      "trendshiftUrl": "https://trendshift.io/repositories/400548",
+      "language": "HTML",
+      "topics": [],
+      "dateCreated": "2026-12-06T11:32:02Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "horizon-rust/horizon",
+      "owner": "horizon-rust",
+      "repo": "horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "githubUrl": "https://github.com/horizon-rust/horizon",
+      "trendshiftUrl": "https://trendshift.io/repositories/307677",
+      "language": "Rust",
+      "topics": [
+        "Game"
+      ],
+      "dateCreated": "2026-10-03T17:08:48Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "repo": "f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "githubUrl": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshiftUrl": "https://trendshift.io/repositories/380888",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-11-26T17:53:07Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "repo": "dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshiftUrl": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "topics": [
+        "AI chat"
+      ],
+      "dateCreated": "2026-10-25T08:09:52Z"
+    }
+  ]
+}
