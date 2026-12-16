@@ -4,7 +4,7 @@
   "periodLabel": "Hari ini",
   "period": null,
   "sourceUrl": "https://trendshift.io/",
-  "fetchedAt": "2026-12-15T20:45:40.177Z",
+  "fetchedAt": "2026-12-16T12:45:50.908Z",
   "repos": [
     {
       "rank": 1,
@@ -15,44 +15,48 @@
       "githubUrl": "https://github.com/walidboulanouar/freefall",
       "trendshiftUrl": "https://trendshift.io/repositories/415914",
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "AI agent"
+      ],
       "dateCreated": "2026-12-15T00:03:35Z"
     },
     {
       "rank": 2,
-      "fullName": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "repo": "hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "githubUrl": "https://github.com/heygen-com/hyperframes",
-      "trendshiftUrl": "https://trendshift.io/repositories/26131",
-      "language": "TypeScript",
+      "fullName": "Inginnng/EditHere",
+      "owner": "Inginnng",
+      "repo": "EditHere",
+      "description": "EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。",
+      "githubUrl": "https://github.com/Inginnng/EditHere",
+      "trendshiftUrl": "https://trendshift.io/repositories/269890",
+      "language": "C++",
       "topics": [],
-      "dateCreated": "2026-03-10T01:51:06Z"
+      "dateCreated": "2026-09-11T10:47:27Z"
     },
     {
       "rank": 3,
-      "fullName": "LewisOrton/tailremote",
-      "owner": "LewisOrton",
-      "repo": "tailremote",
-      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "githubUrl": "https://github.com/LewisOrton/tailremote",
-      "trendshiftUrl": "https://trendshift.io/repositories/400914",
-      "language": "C",
+      "fullName": "PopostAI/popost",
+      "owner": "PopostAI",
+      "repo": "popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "githubUrl": "https://github.com/PopostAI/popost",
+      "trendshiftUrl": "https://trendshift.io/repositories/366281",
+      "language": "HTML",
       "topics": [],
-      "dateCreated": "2026-12-02T11:33:28Z"
+      "dateCreated": "2026-11-19T07:20:33Z"
     },
     {
       "rank": 4,
-      "fullName": "rokartur/rscode",
-      "owner": "rokartur",
-      "repo": "rscode",
-      "description": "Visual Studio Code, rebuilt in Rust",
-      "githubUrl": "https://github.com/rokartur/rscode",
-      "trendshiftUrl": "https://trendshift.io/repositories/392906",
-      "language": "Rust",
-      "topics": [],
-      "dateCreated": "2026-11-25T10:08:13Z"
+      "fullName": "saadkamal/opensky",
+      "owner": "saadkamal",
+      "repo": "opensky",
+      "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+      "githubUrl": "https://github.com/saadkamal/opensky",
+      "trendshiftUrl": "https://trendshift.io/repositories/415832",
+      "language": "JavaScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-14T22:23:08Z"
     },
     {
       "rank": 5,
@@ -71,67 +75,65 @@
     },
     {
       "rank": 6,
-      "fullName": "twobirdsfly/Hentai-Park",
-      "owner": "twobirdsfly",
-      "repo": "Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
-      "trendshiftUrl": "https://trendshift.io/repositories/358739",
-      "language": "TypeScript",
+      "fullName": "LewisOrton/tailremote",
+      "owner": "LewisOrton",
+      "repo": "tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "githubUrl": "https://github.com/LewisOrton/tailremote",
+      "trendshiftUrl": "https://trendshift.io/repositories/400914",
+      "language": "C",
       "topics": [],
-      "dateCreated": "2026-10-11T04:00:54Z"
+      "dateCreated": "2026-12-02T11:33:28Z"
     },
     {
       "rank": 7,
-      "fullName": "doorlessai/explainer-video",
-      "owner": "doorlessai",
-      "repo": "explainer-video",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "githubUrl": "https://github.com/doorlessai/explainer-video",
-      "trendshiftUrl": "https://trendshift.io/repositories/400548",
+      "fullName": "Hithink-Tech-Org/Financial-API",
+      "owner": "Hithink-Tech-Org",
+      "repo": "Financial-API",
+      "description": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development.",
+      "githubUrl": "https://github.com/Hithink-Tech-Org/Financial-API",
+      "trendshiftUrl": "https://trendshift.io/repositories/164605",
       "language": "HTML",
       "topics": [],
-      "dateCreated": "2026-12-06T11:32:02Z"
+      "dateCreated": "2026-06-09T02:28:17Z"
     },
     {
       "rank": 8,
-      "fullName": "horizon-rust/horizon",
-      "owner": "horizon-rust",
-      "repo": "horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "githubUrl": "https://github.com/horizon-rust/horizon",
-      "trendshiftUrl": "https://trendshift.io/repositories/307677",
-      "language": "Rust",
-      "topics": [
-        "Game"
-      ],
-      "dateCreated": "2026-10-03T17:08:48Z"
+      "fullName": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "githubUrl": "https://github.com/heygen-com/hyperframes",
+      "trendshiftUrl": "https://trendshift.io/repositories/26131",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-03-10T01:51:06Z"
     },
     {
       "rank": 9,
-      "fullName": "gary23w/f-ck_data_brokers",
-      "owner": "gary23w",
-      "repo": "f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "githubUrl": "https://github.com/gary23w/f-ck_data_brokers",
-      "trendshiftUrl": "https://trendshift.io/repositories/380888",
+      "fullName": "zju3dv/INTACT-JEPA",
+      "owner": "zju3dv",
+      "repo": "INTACT-JEPA",
+      "description": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models.",
+      "githubUrl": "https://github.com/zju3dv/INTACT-JEPA",
+      "trendshiftUrl": "https://trendshift.io/repositories/139026",
       "language": "Python",
-      "topics": [],
-      "dateCreated": "2026-11-26T17:53:07Z"
+      "topics": [
+        "Robotics"
+      ],
+      "dateCreated": "2026-07-28T14:57:30Z"
     },
     {
       "rank": 10,
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "owner": "ccch1mneyyy",
-      "repo": "dsh-Go",
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
-      "trendshiftUrl": "https://trendshift.io/repositories/319451",
-      "language": "Dart",
-      "topics": [
-        "AI chat"
-      ],
-      "dateCreated": "2026-10-25T08:09:52Z"
+      "fullName": "Zen-Labs-Corp/hatamoto",
+      "owner": "Zen-Labs-Corp",
+      "repo": "hatamoto",
+      "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+      "githubUrl": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "trendshiftUrl": "https://trendshift.io/repositories/368411",
+      "language": "Go",
+      "topics": [],
+      "dateCreated": "2026-10-27T03:50:28Z"
     }
   ]
 }
