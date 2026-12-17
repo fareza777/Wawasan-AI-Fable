@@ -1,0 +1,141 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-17T07:38:31.266Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "repo": "freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "githubUrl": "https://github.com/walidboulanouar/freefall",
+      "trendshiftUrl": "https://trendshift.io/repositories/415914",
+      "language": "Python",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-15T00:03:35Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "cbingb666/115master",
+      "owner": "cbingb666",
+      "repo": "115master",
+      "description": "115网盘脚本  |  超越所见",
+      "githubUrl": "https://github.com/cbingb666/115master",
+      "trendshiftUrl": "https://trendshift.io/repositories/194240",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2025-01-24T18:44:49Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "Minglink/dsh-infinite-gen-n",
+      "owner": "Minglink",
+      "repo": "dsh-infinite-gen-n",
+      "description": "无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
+      "githubUrl": "https://github.com/Minglink/dsh-infinite-gen-n",
+      "trendshiftUrl": "https://trendshift.io/repositories/359441",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-11-14T17:52:48Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "saadkamal/opensky",
+      "owner": "saadkamal",
+      "repo": "opensky",
+      "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+      "githubUrl": "https://github.com/saadkamal/opensky",
+      "trendshiftUrl": "https://trendshift.io/repositories/415832",
+      "language": "JavaScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-14T22:23:08Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "azakhary/humanoit",
+      "owner": "azakhary",
+      "repo": "humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "githubUrl": "https://github.com/azakhary/humanoit",
+      "trendshiftUrl": "https://trendshift.io/repositories/419847",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-15T16:09:30Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "SirilLM/siri-llm",
+      "owner": "SirilLM",
+      "repo": "siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "githubUrl": "https://github.com/SirilLM/siri-llm",
+      "trendshiftUrl": "https://trendshift.io/repositories/420134",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-16T14:01:50Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "repo": "ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "githubUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshiftUrl": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "topics": [
+        "Audio production"
+      ],
+      "dateCreated": "2026-12-11T04:21:45Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "nexu-io/opentv",
+      "owner": "nexu-io",
+      "repo": "opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — full-stack AI director studio to ship 1M-view & $100K short dramas at 1/10 cost. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Make one short drama, localize & monetize globally on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "githubUrl": "https://github.com/nexu-io/opentv",
+      "trendshiftUrl": "https://trendshift.io/repositories/418432",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-12-14T16:35:31Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "lymvista/DeskDive",
+      "owner": "lymvista",
+      "repo": "DeskDive",
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "githubUrl": "https://github.com/lymvista/DeskDive",
+      "trendshiftUrl": "https://trendshift.io/repositories/416285",
+      "language": "Rust",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-15T09:45:49Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "githubUrl": "https://github.com/shanraisshan/claude-code-best-practice",
+      "trendshiftUrl": "https://trendshift.io/repositories/20530",
+      "language": "HTML",
+      "topics": [
+        "Learning resources",
+        "Curated list"
+      ],
+      "dateCreated": "2025-10-31T14:15:28Z"
+    }
+  ]
+}
