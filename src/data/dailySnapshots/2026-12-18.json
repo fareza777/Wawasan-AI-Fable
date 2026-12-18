@@ -1,0 +1,147 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-18T06:59:40.849Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "zlab-princeton-internal/writing-guide",
+      "owner": "zlab-princeton-internal",
+      "repo": "writing-guide",
+      "description": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
+      "githubUrl": "https://github.com/zlab-princeton-internal/writing-guide",
+      "trendshiftUrl": "https://trendshift.io/repositories/420086",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-04-05T22:17:08Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "repo": "freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "githubUrl": "https://github.com/walidboulanouar/freefall",
+      "trendshiftUrl": "https://trendshift.io/repositories/415914",
+      "language": "Python",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-15T00:03:35Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "51bodila/101-percent-of-astra-6.3",
+      "owner": "51bodila",
+      "repo": "101-percent-of-astra-6.3",
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "githubUrl": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "trendshiftUrl": "https://trendshift.io/repositories/421838",
+      "language": "PowerShell",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-12-17T17:43:09Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "jd-opensource/AnyDive",
+      "owner": "jd-opensource",
+      "repo": "AnyDive",
+      "description": "",
+      "githubUrl": "https://github.com/jd-opensource/AnyDive",
+      "trendshiftUrl": "https://trendshift.io/repositories/420425",
+      "language": "JavaScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-17T05:47:05Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "google-gemini/gemini-skills",
+      "owner": "google-gemini",
+      "repo": "gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "githubUrl": "https://github.com/google-gemini/gemini-skills",
+      "trendshiftUrl": "https://trendshift.io/repositories/21981",
+      "language": "Python",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-02-06T04:17:28Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "yushu-ing/MacOverseas",
+      "owner": "yushu-ing",
+      "repo": "MacOverseas",
+      "description": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass）",
+      "githubUrl": "https://github.com/yushu-ing/MacOverseas",
+      "trendshiftUrl": "https://trendshift.io/repositories/421372",
+      "language": "Swift",
+      "topics": [],
+      "dateCreated": "2026-12-16T07:40:07Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "repo": "ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "githubUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshiftUrl": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "topics": [
+        "Audio production"
+      ],
+      "dateCreated": "2026-12-11T04:21:45Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "zlab-princeton-internal/figure-guide",
+      "owner": "zlab-princeton-internal",
+      "repo": "figure-guide",
+      "description": "",
+      "githubUrl": "https://github.com/zlab-princeton-internal/figure-guide",
+      "trendshiftUrl": "https://trendshift.io/repositories/420087",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-03-28T18:47:59Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "openai/plugins",
+      "owner": "openai",
+      "repo": "plugins",
+      "description": "OpenAI Plugins",
+      "githubUrl": "https://github.com/openai/plugins",
+      "trendshiftUrl": "https://trendshift.io/repositories/27064",
+      "language": "JavaScript",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2026-03-04T21:52:32Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "githubUrl": "https://github.com/shanraisshan/claude-code-best-practice",
+      "trendshiftUrl": "https://trendshift.io/repositories/20530",
+      "language": "HTML",
+      "topics": [
+        "Learning resources",
+        "Curated list"
+      ],
+      "dateCreated": "2025-10-31T14:15:28Z"
+    }
+  ]
+}
