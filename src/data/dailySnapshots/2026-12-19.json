@@ -1,0 +1,143 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-19T06:46:53.449Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "anthropics/rattle",
+      "owner": "anthropics",
+      "repo": "rattle",
+      "description": "",
+      "githubUrl": "https://github.com/anthropics/rattle",
+      "trendshiftUrl": "https://trendshift.io/repositories/422432",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-17T15:10:54Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "jonathanmuller/NoModem",
+      "owner": "jonathanmuller",
+      "repo": "NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "githubUrl": "https://github.com/jonathanmuller/NoModem",
+      "trendshiftUrl": "https://trendshift.io/repositories/420590",
+      "language": "C",
+      "topics": [
+        "Embedded"
+      ],
+      "dateCreated": "2026-12-17T08:51:46Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "azakhary/humanoit",
+      "owner": "azakhary",
+      "repo": "humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "githubUrl": "https://github.com/azakhary/humanoit",
+      "trendshiftUrl": "https://trendshift.io/repositories/419847",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-15T16:09:30Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "openhackai/OpenHack",
+      "owner": "openhackai",
+      "repo": "OpenHack",
+      "description": "Open Source Agentic Security Scanner",
+      "githubUrl": "https://github.com/openhackai/OpenHack",
+      "trendshiftUrl": "https://trendshift.io/repositories/45675",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-05-23T06:52:21Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "githubUrl": "https://github.com/NVIDIA/NOCA",
+      "trendshiftUrl": "https://trendshift.io/repositories/424210",
+      "language": "Python",
+      "topics": [
+        "AI agent",
+        "Agent sandbox"
+      ],
+      "dateCreated": "2026-07-21T22:04:12Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "repo": "freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "githubUrl": "https://github.com/walidboulanouar/freefall",
+      "trendshiftUrl": "https://trendshift.io/repositories/415914",
+      "language": "Python",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-15T00:03:35Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "repo": "ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "githubUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshiftUrl": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "topics": [
+        "Audio production"
+      ],
+      "dateCreated": "2026-12-11T04:21:45Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "PopostAI/popost",
+      "owner": "PopostAI",
+      "repo": "popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "githubUrl": "https://github.com/PopostAI/popost",
+      "trendshiftUrl": "https://trendshift.io/repositories/366281",
+      "language": "HTML",
+      "topics": [],
+      "dateCreated": "2026-11-19T07:20:33Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "sybil-solutions/inference-optimisation-skill",
+      "owner": "sybil-solutions",
+      "repo": "inference-optimisation-skill",
+      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "githubUrl": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "trendshiftUrl": "https://trendshift.io/repositories/362015",
+      "language": "Python",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-11-16T18:40:04Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "githubUrl": "https://github.com/Leonxlnx/cinetic",
+      "trendshiftUrl": "https://trendshift.io/repositories/282488",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-09-28T22:57:22Z"
+    }
+  ]
+}
