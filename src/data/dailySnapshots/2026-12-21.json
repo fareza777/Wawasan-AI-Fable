@@ -1,0 +1,134 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-21T07:42:17.787Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "the-shop/mitnc",
+      "owner": "the-shop",
+      "repo": "mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "githubUrl": "https://github.com/the-shop/mitnc",
+      "trendshiftUrl": "https://trendshift.io/repositories/425754",
+      "topics": [],
+      "dateCreated": "2026-12-19T13:24:49Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "githubUrl": "https://github.com/NVIDIA/NOCA",
+      "trendshiftUrl": "https://trendshift.io/repositories/424210",
+      "language": "Python",
+      "topics": [
+        "AI agent",
+        "Agent sandbox"
+      ],
+      "dateCreated": "2026-07-21T22:04:12Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "owner": "GuangYiDing",
+      "repo": "OPPO-Pad-Mini-macOS-Release",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "githubUrl": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "trendshiftUrl": "https://trendshift.io/repositories/426058",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-12-16T14:12:21Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "tiestorekeeperclient/Lossless-Scaling-Desktop",
+      "owner": "tiestorekeeperclient",
+      "repo": "Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "githubUrl": "https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop",
+      "trendshiftUrl": "https://trendshift.io/repositories/426096",
+      "language": "HTML",
+      "topics": [
+        "Image editing"
+      ],
+      "dateCreated": "2026-12-19T16:06:45Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "google/GNM",
+      "owner": "google",
+      "repo": "GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "githubUrl": "https://github.com/google/GNM",
+      "trendshiftUrl": "https://trendshift.io/repositories/83380",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-03-23T14:54:38Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "Sudhendra/pretrain-index",
+      "owner": "Sudhendra",
+      "repo": "pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "githubUrl": "https://github.com/Sudhendra/pretrain-index",
+      "trendshiftUrl": "https://trendshift.io/repositories/425930",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-12-19T21:14:14Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "githubUrl": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshiftUrl": "https://trendshift.io/repositories/358739",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-10-11T04:00:54Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "stencil-hq/tern",
+      "owner": "stencil-hq",
+      "repo": "tern",
+      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+      "githubUrl": "https://github.com/stencil-hq/tern",
+      "trendshiftUrl": "https://trendshift.io/repositories/425830",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-08T23:15:03Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "githubUrl": "https://github.com/Leonxlnx/cinetic",
+      "trendshiftUrl": "https://trendshift.io/repositories/282488",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-09-28T22:57:22Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "anthropics/rattle",
+      "owner": "anthropics",
+      "repo": "rattle",
+      "description": "",
+      "githubUrl": "https://github.com/anthropics/rattle",
+      "trendshiftUrl": "https://trendshift.io/repositories/422432",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-17T15:10:54Z"
+    }
+  ]
+}
