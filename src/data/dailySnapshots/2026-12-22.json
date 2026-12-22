@@ -1,0 +1,133 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-22T07:48:51.040Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "ruvnet/RuView",
+      "owner": "ruvnet",
+      "repo": "RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "githubUrl": "https://github.com/ruvnet/RuView",
+      "trendshiftUrl": "https://trendshift.io/repositories/22266",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2025-06-07T04:32:30Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "google/GNM",
+      "owner": "google",
+      "repo": "GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "githubUrl": "https://github.com/google/GNM",
+      "trendshiftUrl": "https://trendshift.io/repositories/83380",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-03-23T14:54:38Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "githubUrl": "https://github.com/Leonxlnx/cinetic",
+      "trendshiftUrl": "https://trendshift.io/repositories/282488",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-09-28T22:57:22Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "Dpro-at/Girru",
+      "owner": "Dpro-at",
+      "repo": "Girru",
+      "description": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
+      "githubUrl": "https://github.com/Dpro-at/Girru",
+      "trendshiftUrl": "https://trendshift.io/repositories/314367",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2025-05-30T09:49:47Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "getcheap-dev/get-cheap-ai",
+      "owner": "getcheap-dev",
+      "repo": "get-cheap-ai",
+      "description": "AI中转站推荐｜API中转站测评排行榜",
+      "githubUrl": "https://github.com/getcheap-dev/get-cheap-ai",
+      "trendshiftUrl": "https://trendshift.io/repositories/426202",
+      "language": "Astro",
+      "topics": [],
+      "dateCreated": "2026-12-14T20:02:52Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "getcheap-dev/get-cheap-claude",
+      "owner": "getcheap-dev",
+      "repo": "get-cheap-claude",
+      "description": "Claude API 中转测评｜AI中转站分组对比",
+      "githubUrl": "https://github.com/getcheap-dev/get-cheap-claude",
+      "trendshiftUrl": "https://trendshift.io/repositories/426384",
+      "language": "Astro",
+      "topics": [],
+      "dateCreated": "2026-12-14T20:03:02Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "getcheap-dev/get-cheap-gpt",
+      "owner": "getcheap-dev",
+      "repo": "get-cheap-gpt",
+      "description": "GPT / Codex 中转测评｜AI中转站七日走势与 API 价格",
+      "githubUrl": "https://github.com/getcheap-dev/get-cheap-gpt",
+      "trendshiftUrl": "https://trendshift.io/repositories/426289",
+      "language": "Astro",
+      "topics": [],
+      "dateCreated": "2026-12-14T20:02:57Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "the-shop/mitnc",
+      "owner": "the-shop",
+      "repo": "mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "githubUrl": "https://github.com/the-shop/mitnc",
+      "trendshiftUrl": "https://trendshift.io/repositories/425754",
+      "topics": [],
+      "dateCreated": "2026-12-19T13:24:49Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "owner": "GuangYiDing",
+      "repo": "OPPO-Pad-Mini-macOS-Release",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "githubUrl": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "trendshiftUrl": "https://trendshift.io/repositories/426058",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2026-12-16T14:12:21Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "repo": "VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "githubUrl": "https://github.com/debpalash/VoiceStudio",
+      "trendshiftUrl": "https://trendshift.io/repositories/28176",
+      "language": "Python",
+      "topics": [
+        "Text to speech"
+      ],
+      "dateCreated": "2026-04-09T21:40:26Z"
+    }
+  ]
+}
