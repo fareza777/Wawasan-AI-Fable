@@ -1,0 +1,135 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-23T07:41:17.658Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "anomalyco/blood",
+      "owner": "anomalyco",
+      "repo": "blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "githubUrl": "https://github.com/anomalyco/blood",
+      "trendshiftUrl": "https://trendshift.io/repositories/411221",
+      "topics": [],
+      "dateCreated": "2026-12-12T01:26:58Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "anthropics/crypto-notes",
+      "owner": "anthropics",
+      "repo": "crypto-notes",
+      "description": "",
+      "githubUrl": "https://github.com/anthropics/crypto-notes",
+      "trendshiftUrl": "https://trendshift.io/repositories/429492",
+      "language": "Lean",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-12-03T17:21:01Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "uumit-ai/dsh-uumit-remote",
+      "owner": "uumit-ai",
+      "repo": "dsh-uumit-remote",
+      "description": "",
+      "githubUrl": "https://github.com/uumit-ai/dsh-uumit-remote",
+      "trendshiftUrl": "https://trendshift.io/repositories/389545",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-10-19T08:53:13Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "RxinnotRstar/Rxinns-video-museum",
+      "owner": "RxinnotRstar",
+      "repo": "Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "githubUrl": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "trendshiftUrl": "https://trendshift.io/repositories/428647",
+      "topics": [],
+      "dateCreated": "2021-05-20T17:31:25Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "huami1314/GestaltX",
+      "owner": "huami1314",
+      "repo": "GestaltX",
+      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "githubUrl": "https://github.com/huami1314/GestaltX",
+      "trendshiftUrl": "https://trendshift.io/repositories/345580",
+      "language": "Swift",
+      "topics": [],
+      "dateCreated": "2026-11-09T05:15:48Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "HuhDept/WinRust",
+      "owner": "HuhDept",
+      "repo": "WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "githubUrl": "https://github.com/HuhDept/WinRust",
+      "trendshiftUrl": "https://trendshift.io/repositories/364300",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-11-17T14:27:06Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "githubUrl": "https://github.com/NVIDIA/NOCA",
+      "trendshiftUrl": "https://trendshift.io/repositories/424210",
+      "language": "Python",
+      "topics": [
+        "AI agent",
+        "Agent sandbox"
+      ],
+      "dateCreated": "2026-07-21T22:04:12Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "githubUrl": "https://github.com/kalil0321/reverse-api-engineer",
+      "trendshiftUrl": "https://trendshift.io/repositories/19283",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2025-12-23T14:04:45Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "Taichu-AI/ZDTaichu5.1-4B",
+      "owner": "Taichu-AI",
+      "repo": "ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "githubUrl": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "trendshiftUrl": "https://trendshift.io/repositories/427871",
+      "language": "Python",
+      "topics": [
+        "Robotics"
+      ],
+      "dateCreated": "2026-12-18T15:11:56Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "cloudspannerecosystem/spannercg",
+      "owner": "cloudspannerecosystem",
+      "repo": "spannercg",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "githubUrl": "https://github.com/cloudspannerecosystem/spannercg",
+      "trendshiftUrl": "https://trendshift.io/repositories/429114",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-11-30T18:29:29Z"
+    }
+  ]
+}
