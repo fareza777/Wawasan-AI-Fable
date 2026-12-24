@@ -1,0 +1,138 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-24T07:44:47.881Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "uumit-ai/dsh-uumit-remote",
+      "owner": "uumit-ai",
+      "repo": "dsh-uumit-remote",
+      "description": "",
+      "githubUrl": "https://github.com/uumit-ai/dsh-uumit-remote",
+      "trendshiftUrl": "https://trendshift.io/repositories/389545",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-10-19T08:53:13Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "D-Robotics/moss",
+      "owner": "D-Robotics",
+      "repo": "moss",
+      "description": "",
+      "githubUrl": "https://github.com/D-Robotics/moss",
+      "trendshiftUrl": "https://trendshift.io/repositories/122324",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-05-22T10:23:59Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "RxinnotRstar/Rxinns-video-museum",
+      "owner": "RxinnotRstar",
+      "repo": "Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "githubUrl": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "trendshiftUrl": "https://trendshift.io/repositories/428647",
+      "topics": [],
+      "dateCreated": "2021-05-20T17:31:25Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "repo": "dsh-Go",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshiftUrl": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "topics": [
+        "AI chat"
+      ],
+      "dateCreated": "2026-10-25T08:09:52Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "repo": "ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "githubUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshiftUrl": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "topics": [
+        "Audio production"
+      ],
+      "dateCreated": "2026-12-11T04:21:45Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "Taichu-AI/ZDTaichu5.1-4B",
+      "owner": "Taichu-AI",
+      "repo": "ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "githubUrl": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "trendshiftUrl": "https://trendshift.io/repositories/427871",
+      "language": "Python",
+      "topics": [
+        "Robotics"
+      ],
+      "dateCreated": "2026-12-18T15:11:56Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "owner": "brainintelli",
+      "repo": "BioSignal-Guided-LLM-Reinforcement-Learning",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "githubUrl": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "trendshiftUrl": "https://trendshift.io/repositories/376567",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-11-24T02:39:01Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "Cosmo/pectin",
+      "owner": "Cosmo",
+      "repo": "pectin",
+      "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+      "githubUrl": "https://github.com/Cosmo/pectin",
+      "trendshiftUrl": "https://trendshift.io/repositories/427825",
+      "language": "C",
+      "topics": [],
+      "dateCreated": "2026-12-16T03:30:17Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "localtonet/elio",
+      "owner": "localtonet",
+      "repo": "elio",
+      "description": "A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and Android.",
+      "githubUrl": "https://github.com/localtonet/elio",
+      "trendshiftUrl": "https://trendshift.io/repositories/354848",
+      "language": "C#",
+      "topics": [],
+      "dateCreated": "2026-11-12T10:49:47Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "mlflow/mlflow",
+      "owner": "mlflow",
+      "repo": "mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "githubUrl": "https://github.com/mlflow/mlflow",
+      "trendshiftUrl": "https://trendshift.io/repositories/1411",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2018-06-05T16:05:58Z"
+    }
+  ]
+}
