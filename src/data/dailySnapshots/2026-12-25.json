@@ -1,0 +1,139 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-25T07:56:46.608Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "yetone/alma",
+      "owner": "yetone",
+      "repo": "alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "githubUrl": "https://github.com/yetone/alma",
+      "trendshiftUrl": "https://trendshift.io/repositories/432568",
+      "language": "Go",
+      "topics": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-12-24T12:09:19Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "farmerjiang/Cyber-Museum-Zihan-Meng",
+      "owner": "farmerjiang",
+      "repo": "Cyber-Museum-Zihan-Meng",
+      "description": "赛博博物馆展品——孟子涵",
+      "githubUrl": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+      "trendshiftUrl": "https://trendshift.io/repositories/432566",
+      "topics": [],
+      "dateCreated": "2026-12-24T12:10:24Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "owner": "xingrui7878-crypto",
+      "repo": "LokoSpace-AI-Desktop",
+      "description": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。",
+      "githubUrl": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "trendshiftUrl": "https://trendshift.io/repositories/431702",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-22T09:24:35Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "githubUrl": "https://github.com/Thysrael/Horizon",
+      "trendshiftUrl": "https://trendshift.io/repositories/22864",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-02-20T08:22:45Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "cheng8214/LenoMusic",
+      "owner": "cheng8214",
+      "repo": "LenoMusic",
+      "description": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
+      "githubUrl": "https://github.com/cheng8214/LenoMusic",
+      "trendshiftUrl": "https://trendshift.io/repositories/400840",
+      "language": "PowerShell",
+      "topics": [],
+      "dateCreated": "2026-10-08T06:08:09Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "githubUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "trendshiftUrl": "https://trendshift.io/repositories/15781",
+      "language": "Python",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2025-11-30T11:36:31Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "tigerless-labs/agent-memory",
+      "owner": "tigerless-labs",
+      "repo": "agent-memory",
+      "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
+      "githubUrl": "https://github.com/tigerless-labs/agent-memory",
+      "trendshiftUrl": "https://trendshift.io/repositories/214454",
+      "language": "Python",
+      "topics": [
+        "AI memory"
+      ],
+      "dateCreated": "2026-09-01T21:52:29Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "RxinnotRstar/Rxinns-video-museum",
+      "owner": "RxinnotRstar",
+      "repo": "Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "githubUrl": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "trendshiftUrl": "https://trendshift.io/repositories/428647",
+      "topics": [],
+      "dateCreated": "2021-05-20T17:31:25Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "tigerless-labs/cost-xray",
+      "owner": "tigerless-labs",
+      "repo": "cost-xray",
+      "description": "See what Claude Code and Codex actually send to the API — and what each part costs.",
+      "githubUrl": "https://github.com/tigerless-labs/cost-xray",
+      "trendshiftUrl": "https://trendshift.io/repositories/51218",
+      "language": "Python",
+      "topics": [
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-06-06T04:30:36Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "githubUrl": "https://github.com/kalil0321/reverse-api-engineer",
+      "trendshiftUrl": "https://trendshift.io/repositories/19283",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2025-12-23T14:04:45Z"
+    }
+  ]
+}
