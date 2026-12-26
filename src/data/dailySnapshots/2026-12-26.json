@@ -1,0 +1,146 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-26T07:39:52.854Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "fursonek/smooth",
+      "owner": "fursonek",
+      "repo": "smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "githubUrl": "https://github.com/fursonek/smooth",
+      "trendshiftUrl": "https://trendshift.io/repositories/432697",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-24T22:29:12Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "context-dot-dev/blood-browser",
+      "owner": "context-dot-dev",
+      "repo": "blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "githubUrl": "https://github.com/context-dot-dev/blood-browser",
+      "trendshiftUrl": "https://trendshift.io/repositories/433629",
+      "language": "JavaScript",
+      "topics": [
+        "Browser automation"
+      ],
+      "dateCreated": "2026-12-25T22:36:33Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "anomalyco/bloodshot",
+      "owner": "anomalyco",
+      "repo": "bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "githubUrl": "https://github.com/anomalyco/bloodshot",
+      "trendshiftUrl": "https://trendshift.io/repositories/433627",
+      "language": "Objective-C",
+      "topics": [],
+      "dateCreated": "2026-12-25T22:13:37Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "githubUrl": "https://github.com/Thysrael/Horizon",
+      "trendshiftUrl": "https://trendshift.io/repositories/22864",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-02-20T08:22:45Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "VUILabsAI/Luna-Translator",
+      "owner": "VUILabsAI",
+      "repo": "Luna-Translator",
+      "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
+      "githubUrl": "https://github.com/VUILabsAI/Luna-Translator",
+      "trendshiftUrl": "https://trendshift.io/repositories/379533",
+      "language": "TypeScript",
+      "topics": [
+        "AI translation"
+      ],
+      "dateCreated": "2026-10-28T09:55:27Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "pingdotgg/t3os",
+      "owner": "pingdotgg",
+      "repo": "t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "githubUrl": "https://github.com/pingdotgg/t3os",
+      "trendshiftUrl": "https://trendshift.io/repositories/433433",
+      "language": "Python",
+      "topics": [
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-12-21T09:14:37Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "openai/openai-live-esp32",
+      "owner": "openai",
+      "repo": "openai-live-esp32",
+      "description": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
+      "githubUrl": "https://github.com/openai/openai-live-esp32",
+      "trendshiftUrl": "https://trendshift.io/repositories/424338",
+      "language": "C",
+      "topics": [
+        "Voice agent",
+        "Embedded"
+      ],
+      "dateCreated": "2026-10-05T23:37:16Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "yetone/alma",
+      "owner": "yetone",
+      "repo": "alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "githubUrl": "https://github.com/yetone/alma",
+      "trendshiftUrl": "https://trendshift.io/repositories/432568",
+      "language": "Go",
+      "topics": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "dateCreated": "2026-12-24T12:09:19Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "lusor-ai/lusor",
+      "owner": "lusor-ai",
+      "repo": "lusor",
+      "description": "Turn mobile apps into agent-ready data. Scrape, crawl and interact with mobile app data on iOS and Android devices. The Firecrawl for phones.",
+      "githubUrl": "https://github.com/lusor-ai/lusor",
+      "trendshiftUrl": "https://trendshift.io/repositories/401314",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-10-01T14:47:05Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "deeplethe/sandstorm",
+      "owner": "deeplethe",
+      "repo": "sandstorm",
+      "description": "Run thousands of AI agent sandboxes on the cheapest machines.",
+      "githubUrl": "https://github.com/deeplethe/sandstorm",
+      "trendshiftUrl": "https://trendshift.io/repositories/28565",
+      "language": "Rust",
+      "topics": [
+        "Agent sandbox"
+      ],
+      "dateCreated": "2026-05-11T17:42:24Z"
+    }
+  ]
+}
