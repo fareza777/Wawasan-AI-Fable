@@ -1,0 +1,132 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-27T07:38:13.642Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "Violetvasolve52/lossless-scaling",
+      "owner": "Violetvasolve52",
+      "repo": "lossless-scaling",
+      "description": "Lossless Scaling 2026 automated deployment pipeline for seamless local workstation environment adaptation and optimization.",
+      "githubUrl": "https://github.com/Violetvasolve52/lossless-scaling",
+      "trendshiftUrl": "https://trendshift.io/repositories/433291",
+      "language": "HTML",
+      "topics": [],
+      "dateCreated": "2026-06-10T18:04:02Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "owner": "User-fpj",
+      "repo": "-NSFW-AI-Image-Video-Generator",
+      "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "githubUrl": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "trendshiftUrl": "https://trendshift.io/repositories/434628",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2026-12-26T18:25:56Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "DensitySparkComply/valorant-menu",
+      "owner": "DensitySparkComply",
+      "repo": "valorant-menu",
+      "description": "Valorant 2026 pre-configured environment for seamless desktop software utility deployment on professional workstations.",
+      "githubUrl": "https://github.com/DensitySparkComply/valorant-menu",
+      "trendshiftUrl": "https://trendshift.io/repositories/432211",
+      "language": "HTML",
+      "topics": [
+        "Game"
+      ],
+      "dateCreated": "2026-06-10T17:37:26Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "jualatikah/rob",
+      "owner": "jualatikah",
+      "repo": "rob",
+      "description": "",
+      "githubUrl": "https://github.com/jualatikah/rob",
+      "trendshiftUrl": "https://trendshift.io/repositories/433434",
+      "language": "CSS",
+      "topics": [],
+      "dateCreated": "2026-12-23T14:07:35Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "Excellencedicanyon/External-Rob-Run-Renz",
+      "owner": "Excellencedicanyon",
+      "repo": "External-Rob-Run-Renz",
+      "description": "",
+      "githubUrl": "https://github.com/Excellencedicanyon/External-Rob-Run-Renz",
+      "trendshiftUrl": "https://trendshift.io/repositories/433858",
+      "topics": [
+        "Game"
+      ],
+      "dateCreated": "2026-08-21T15:00:55Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "RogueJouninTower/gta-6-density",
+      "owner": "RogueJouninTower",
+      "repo": "gta-6-density",
+      "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+      "githubUrl": "https://github.com/RogueJouninTower/gta-6-density",
+      "trendshiftUrl": "https://trendshift.io/repositories/432814",
+      "topics": [],
+      "dateCreated": "2026-06-10T17:54:47Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "HeyPuter/everything",
+      "owner": "HeyPuter",
+      "repo": "everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "githubUrl": "https://github.com/HeyPuter/everything",
+      "trendshiftUrl": "https://trendshift.io/repositories/304148",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-10-13T16:18:22Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "thisnick/agent-wechat",
+      "owner": "thisnick",
+      "repo": "agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "githubUrl": "https://github.com/thisnick/agent-wechat",
+      "trendshiftUrl": "https://trendshift.io/repositories/202471",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-02-01T10:54:54Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "PennantSortAmend/roblox-solara",
+      "owner": "PennantSortAmend",
+      "repo": "roblox-solara",
+      "description": "roblox roblox roblox roblox roblox roblox roblox roblox roblox roblox roblox executor executor executor executor executor",
+      "githubUrl": "https://github.com/PennantSortAmend/roblox-solara",
+      "trendshiftUrl": "https://trendshift.io/repositories/433327",
+      "topics": [],
+      "dateCreated": "2026-10-03T03:52:13Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "LiteLoaderCC/LiteloaderCC",
+      "owner": "LiteLoaderCC",
+      "repo": "LiteloaderCC",
+      "description": "Fuck Claude! (╬▔皿▔)╯",
+      "githubUrl": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "trendshiftUrl": "https://trendshift.io/repositories/434630",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-23T04:35:10Z"
+    }
+  ]
+}
