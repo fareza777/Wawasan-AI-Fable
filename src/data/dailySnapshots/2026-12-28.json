@@ -1,0 +1,136 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-28T08:40:08.192Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "HeyPuter/everything",
+      "owner": "HeyPuter",
+      "repo": "everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "githubUrl": "https://github.com/HeyPuter/everything",
+      "trendshiftUrl": "https://trendshift.io/repositories/304148",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-10-13T16:18:22Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "LiteLoaderCC/LiteloaderCC",
+      "owner": "LiteLoaderCC",
+      "repo": "LiteloaderCC",
+      "description": "Fuck Claude! (╬▔皿▔)╯",
+      "githubUrl": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "trendshiftUrl": "https://trendshift.io/repositories/434630",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-23T04:35:10Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "githubUrl": "https://github.com/Panniantong/Agent-Reach",
+      "trendshiftUrl": "https://trendshift.io/repositories/24387",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-02-24T02:10:24Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+      "githubUrl": "https://github.com/0x0funky/agent-sprite-forge",
+      "trendshiftUrl": "https://trendshift.io/repositories/42911",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-04-23T20:52:52Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "dkaraush/tinyasr",
+      "owner": "dkaraush",
+      "repo": "tinyasr",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "githubUrl": "https://github.com/dkaraush/tinyasr",
+      "trendshiftUrl": "https://trendshift.io/repositories/360123",
+      "language": "HTML",
+      "topics": [
+        "Speech to text"
+      ],
+      "dateCreated": "2026-11-09T11:36:19Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "canaone-ca/canada-one",
+      "owner": "canaone-ca",
+      "repo": "canada-one",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "githubUrl": "https://github.com/canaone-ca/canada-one",
+      "trendshiftUrl": "https://trendshift.io/repositories/435516",
+      "language": "JavaScript",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-12-24T10:10:00Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "githubUrl": "https://github.com/Thysrael/Horizon",
+      "trendshiftUrl": "https://trendshift.io/repositories/22864",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-02-20T08:22:45Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "githubUrl": "https://github.com/opendatalab/MinerU",
+      "trendshiftUrl": "https://trendshift.io/repositories/11174",
+      "language": "Python",
+      "topics": [
+        "Document parsing"
+      ],
+      "dateCreated": "2024-02-29T08:52:34Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "repo": "f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "githubUrl": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshiftUrl": "https://trendshift.io/repositories/380888",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-11-26T17:53:07Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "anhao/ai-pose-gallery-zh",
+      "owner": "anhao",
+      "repo": "ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "githubUrl": "https://github.com/anhao/ai-pose-gallery-zh",
+      "trendshiftUrl": "https://trendshift.io/repositories/321871",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-10-27T12:24:37Z"
+    }
+  ]
+}
