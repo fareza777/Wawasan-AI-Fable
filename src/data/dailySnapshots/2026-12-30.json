@@ -1,0 +1,139 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-30T08:21:29.335Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "dkaraush/tinyasr",
+      "owner": "dkaraush",
+      "repo": "tinyasr",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "githubUrl": "https://github.com/dkaraush/tinyasr",
+      "trendshiftUrl": "https://trendshift.io/repositories/360123",
+      "language": "HTML",
+      "topics": [
+        "Speech to text"
+      ],
+      "dateCreated": "2026-11-09T11:36:19Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "FreewayHelper45/roblox-solara",
+      "owner": "FreewayHelper45",
+      "repo": "roblox-solara",
+      "description": "roblox roblox roblox roblox roblox roblox roblox roblox roblox roblox roblox executor executor executor executor executor",
+      "githubUrl": "https://github.com/FreewayHelper45/roblox-solara",
+      "trendshiftUrl": "https://trendshift.io/repositories/438058",
+      "topics": [
+        "Game"
+      ],
+      "dateCreated": "2026-10-03T07:56:40Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "zuhairhalawa/AdvisoryGuard",
+      "owner": "zuhairhalawa",
+      "repo": "AdvisoryGuard",
+      "description": "Catch accidental data loss and risky metadata changes in security advisories before publication.",
+      "githubUrl": "https://github.com/zuhairhalawa/AdvisoryGuard",
+      "trendshiftUrl": "https://trendshift.io/repositories/423231",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-10-26T17:13:00Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "cursor/plugins",
+      "owner": "cursor",
+      "repo": "plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "githubUrl": "https://github.com/cursor/plugins",
+      "trendshiftUrl": "https://trendshift.io/repositories/26062",
+      "language": "TypeScript",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2026-01-23T01:57:42Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "repo": "raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "githubUrl": "https://github.com/shinyobjectz/raea",
+      "trendshiftUrl": "https://trendshift.io/repositories/338946",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-10-18T18:08:48Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "poteto/noodle",
+      "owner": "poteto",
+      "repo": "noodle",
+      "description": "Orchestrate agents using skills",
+      "githubUrl": "https://github.com/poteto/noodle",
+      "trendshiftUrl": "https://trendshift.io/repositories/365561",
+      "language": "Go",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-02-22T03:30:41Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "yungSNAT/reformed-agent",
+      "owner": "yungSNAT",
+      "repo": "reformed-agent",
+      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
+      "githubUrl": "https://github.com/yungSNAT/reformed-agent",
+      "trendshiftUrl": "https://trendshift.io/repositories/396974",
+      "language": "Rust",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-11-09T10:47:38Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "repo": "nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+      "githubUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "trendshiftUrl": "https://trendshift.io/repositories/322431",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-10-26T06:22:24Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "constantterm/gln",
+      "owner": "constantterm",
+      "repo": "gln",
+      "description": "",
+      "githubUrl": "https://github.com/constantterm/gln",
+      "trendshiftUrl": "https://trendshift.io/repositories/437463",
+      "language": "Lean",
+      "topics": [],
+      "dateCreated": "2026-12-29T06:10:22Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "NarYuki/Droidmony",
+      "owner": "NarYuki",
+      "repo": "Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "githubUrl": "https://github.com/NarYuki/Droidmony",
+      "trendshiftUrl": "https://trendshift.io/repositories/435761",
+      "language": "Kotlin",
+      "topics": [],
+      "dateCreated": "2026-12-28T08:05:24Z"
+    }
+  ]
+}
