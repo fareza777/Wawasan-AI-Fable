@@ -1,0 +1,144 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2026-12-31T08:24:18.543Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "DeadInternetStudios/wet-pixels",
+      "owner": "DeadInternetStudios",
+      "repo": "wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "githubUrl": "https://github.com/DeadInternetStudios/wet-pixels",
+      "trendshiftUrl": "https://trendshift.io/repositories/439780",
+      "language": "Python",
+      "topics": [
+        "Game engine"
+      ],
+      "dateCreated": "2026-12-30T17:21:59Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "repo": "nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+      "githubUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "trendshiftUrl": "https://trendshift.io/repositories/322431",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-10-26T06:22:24Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "wzc520pyfm/open-intelligent-ui",
+      "owner": "wzc520pyfm",
+      "repo": "open-intelligent-ui",
+      "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+      "githubUrl": "https://github.com/wzc520pyfm/open-intelligent-ui",
+      "trendshiftUrl": "https://trendshift.io/repositories/386630",
+      "language": "TypeScript",
+      "topics": [
+        "UI framework"
+      ],
+      "dateCreated": "2026-11-22T06:22:10Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "poteto/noodle",
+      "owner": "poteto",
+      "repo": "noodle",
+      "description": "Orchestrate agents using skills",
+      "githubUrl": "https://github.com/poteto/noodle",
+      "trendshiftUrl": "https://trendshift.io/repositories/365561",
+      "language": "Go",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-02-22T03:30:41Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "ThingBoot/thingboot-device-esp-idf-sdk",
+      "owner": "ThingBoot",
+      "repo": "thingboot-device-esp-idf-sdk",
+      "description": "Standalone ESP-IDF IoT firmware SDK for ESP32 / ESP32-S3 / ESP32-C6 / ESP32-C3 / ESP32-C2 — Wi-Fi, Ethernet, 4G Cat.1 and Bluetooth Mesh, with MQTT, OTA, BLE provisioning, LAN control and private deployment",
+      "githubUrl": "https://github.com/ThingBoot/thingboot-device-esp-idf-sdk",
+      "trendshiftUrl": "https://trendshift.io/repositories/439060",
+      "language": "C++",
+      "topics": [
+        "Embedded"
+      ],
+      "dateCreated": "2026-07-24T06:40:43Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "janestreet/agent_skills",
+      "owner": "janestreet",
+      "repo": "agent_skills",
+      "description": "Agent skills",
+      "githubUrl": "https://github.com/janestreet/agent_skills",
+      "trendshiftUrl": "https://trendshift.io/repositories/340099",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-11-03T16:50:21Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "cursor/plugins",
+      "owner": "cursor",
+      "repo": "plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "githubUrl": "https://github.com/cursor/plugins",
+      "trendshiftUrl": "https://trendshift.io/repositories/26062",
+      "language": "TypeScript",
+      "topics": [
+        "Curated list"
+      ],
+      "dateCreated": "2026-01-23T01:57:42Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "dkaraush/tinyasr",
+      "owner": "dkaraush",
+      "repo": "tinyasr",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "githubUrl": "https://github.com/dkaraush/tinyasr",
+      "trendshiftUrl": "https://trendshift.io/repositories/360123",
+      "language": "HTML",
+      "topics": [
+        "Speech to text"
+      ],
+      "dateCreated": "2026-11-09T11:36:19Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "xraymemory/shrooms.md",
+      "owner": "xraymemory",
+      "repo": "shrooms.md",
+      "description": "turn on, tune in, clock out. SOUL.md for after work",
+      "githubUrl": "https://github.com/xraymemory/shrooms.md",
+      "trendshiftUrl": "https://trendshift.io/repositories/439744",
+      "topics": [],
+      "dateCreated": "2026-12-30T15:46:02Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "poteto/brainmaxxing",
+      "owner": "poteto",
+      "repo": "brainmaxxing",
+      "description": "stupid simple persistent memory and skill improvement",
+      "githubUrl": "https://github.com/poteto/brainmaxxing",
+      "trendshiftUrl": "https://trendshift.io/repositories/63075",
+      "language": "Python",
+      "topics": [
+        "AI memory"
+      ],
+      "dateCreated": "2026-02-27T06:34:07Z"
+    }
+  ]
+}
