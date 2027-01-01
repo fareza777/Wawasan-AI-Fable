@@ -1,0 +1,141 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2027-01-01T08:47:25.630Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "hindsightai/flywheel",
+      "owner": "hindsightai",
+      "repo": "flywheel",
+      "description": "Hindsight Flywheel: A memory-first agentic operating system.",
+      "githubUrl": "https://github.com/hindsightai/flywheel",
+      "trendshiftUrl": "https://trendshift.io/repositories/439162",
+      "language": "TypeScript",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-10-21T00:35:31Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "hindsightai/hindsight",
+      "owner": "hindsightai",
+      "repo": "hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "githubUrl": "https://github.com/hindsightai/hindsight",
+      "trendshiftUrl": "https://trendshift.io/repositories/15603",
+      "language": "Python",
+      "topics": [
+        "AI memory"
+      ],
+      "dateCreated": "2025-10-30T11:49:48Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "usemoss/moss",
+      "owner": "usemoss",
+      "repo": "moss",
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "githubUrl": "https://github.com/usemoss/moss",
+      "trendshiftUrl": "https://trendshift.io/repositories/31162",
+      "language": "Python",
+      "topics": [
+        "Vector database"
+      ],
+      "dateCreated": "2025-10-04T22:36:49Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "poteto/brainmaxxing",
+      "owner": "poteto",
+      "repo": "brainmaxxing",
+      "description": "stupid simple persistent memory and skill improvement",
+      "githubUrl": "https://github.com/poteto/brainmaxxing",
+      "trendshiftUrl": "https://trendshift.io/repositories/63075",
+      "language": "Python",
+      "topics": [
+        "AI memory"
+      ],
+      "dateCreated": "2026-02-27T06:34:07Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "mino-minomushi/NatuPy",
+      "owner": "mino-minomushi",
+      "repo": "NatuPy",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "githubUrl": "https://github.com/mino-minomushi/NatuPy",
+      "trendshiftUrl": "https://trendshift.io/repositories/437533",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-12-29T07:20:14Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "odysseus-dev/odysseus",
+      "owner": "odysseus-dev",
+      "repo": "odysseus",
+      "description": "Self-hosted AI workspace.",
+      "githubUrl": "https://github.com/odysseus-dev/odysseus",
+      "trendshiftUrl": "https://trendshift.io/repositories/43167",
+      "language": "Python",
+      "topics": [],
+      "dateCreated": "2026-05-31T14:05:51Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "destacalestari56/wan-motion-review",
+      "owner": "destacalestari56",
+      "repo": "wan-motion-review",
+      "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "githubUrl": "https://github.com/destacalestari56/wan-motion-review",
+      "trendshiftUrl": "https://trendshift.io/repositories/440876",
+      "topics": [
+        "Learning resources"
+      ],
+      "dateCreated": "2026-12-31T20:57:16Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "anomalyco/bleed",
+      "owner": "anomalyco",
+      "repo": "bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "githubUrl": "https://github.com/anomalyco/bleed",
+      "trendshiftUrl": "https://trendshift.io/repositories/438614",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-29T14:47:44Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "openai/math",
+      "owner": "openai",
+      "repo": "math",
+      "description": "",
+      "githubUrl": "https://github.com/openai/math",
+      "trendshiftUrl": "https://trendshift.io/repositories/286672",
+      "language": "Lean",
+      "topics": [],
+      "dateCreated": "2026-10-06T21:47:02Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "DeadInternetStudios/wet-pixels",
+      "owner": "DeadInternetStudios",
+      "repo": "wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "githubUrl": "https://github.com/DeadInternetStudios/wet-pixels",
+      "trendshiftUrl": "https://trendshift.io/repositories/439780",
+      "language": "Python",
+      "topics": [
+        "Game engine"
+      ],
+      "dateCreated": "2026-12-30T17:21:59Z"
+    }
+  ]
+}
