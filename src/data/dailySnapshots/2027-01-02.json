@@ -1,0 +1,136 @@
+{
+  "cadence": "daily",
+  "title": "Live trending GitHub repositories — daily momentum ranking",
+  "periodLabel": "Hari ini",
+  "period": null,
+  "sourceUrl": "https://trendshift.io/",
+  "fetchedAt": "2027-01-02T08:12:07.471Z",
+  "repos": [
+    {
+      "rank": 1,
+      "fullName": "zzzgydi/verge",
+      "owner": "zzzgydi",
+      "repo": "verge",
+      "description": "A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.",
+      "githubUrl": "https://github.com/zzzgydi/verge",
+      "trendshiftUrl": "https://trendshift.io/repositories/441642",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2023-12-05T16:21:21Z"
+    },
+    {
+      "rank": 2,
+      "fullName": "cloudflare/computer",
+      "owner": "cloudflare",
+      "repo": "computer",
+      "description": "Give your agent a computer 👾",
+      "githubUrl": "https://github.com/cloudflare/computer",
+      "trendshiftUrl": "https://trendshift.io/repositories/101796",
+      "language": "TypeScript",
+      "topics": [],
+      "dateCreated": "2026-06-05T10:38:15Z"
+    },
+    {
+      "rank": 3,
+      "fullName": "chayanforyou/OpenScanner",
+      "owner": "chayanforyou",
+      "repo": "OpenScanner",
+      "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "githubUrl": "https://github.com/chayanforyou/OpenScanner",
+      "trendshiftUrl": "https://trendshift.io/repositories/441791",
+      "language": "Kotlin",
+      "topics": [],
+      "dateCreated": "2026-12-31T10:15:46Z"
+    },
+    {
+      "rank": 4,
+      "fullName": "openindo/openindo.com",
+      "owner": "openindo",
+      "repo": "openindo.com",
+      "description": "Free developer domains (.indo.dev), Anycast DNS, Custom NS, RDAP/WHOIS, MCP for AI agents & 259+ free tiers. Powered by indo.domains.",
+      "githubUrl": "https://github.com/openindo/openindo.com",
+      "trendshiftUrl": "https://trendshift.io/repositories/441477",
+      "language": "JavaScript",
+      "topics": [],
+      "dateCreated": "2026-12-12T14:36:19Z"
+    },
+    {
+      "rank": 5,
+      "fullName": "yasirnoori/unslop-dashboard",
+      "owner": "yasirnoori",
+      "repo": "unslop-dashboard",
+      "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "githubUrl": "https://github.com/yasirnoori/unslop-dashboard",
+      "trendshiftUrl": "https://trendshift.io/repositories/439966",
+      "language": "CSS",
+      "topics": [
+        "AI skills"
+      ],
+      "dateCreated": "2026-12-31T07:01:02Z"
+    },
+    {
+      "rank": 6,
+      "fullName": "harshabuddala/bloodytube",
+      "owner": "harshabuddala",
+      "repo": "bloodytube",
+      "description": "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood.",
+      "githubUrl": "https://github.com/harshabuddala/bloodytube",
+      "trendshiftUrl": "https://trendshift.io/repositories/441757",
+      "language": "Kotlin",
+      "topics": [],
+      "dateCreated": "2026-12-31T06:25:34Z"
+    },
+    {
+      "rank": 7,
+      "fullName": "koalabrezo/ValEngine",
+      "owner": "koalabrezo",
+      "repo": "ValEngine",
+      "description": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+      "githubUrl": "https://github.com/koalabrezo/ValEngine",
+      "trendshiftUrl": "https://trendshift.io/repositories/440982",
+      "language": "C++",
+      "topics": [],
+      "dateCreated": "2027-01-01T03:20:58Z"
+    },
+    {
+      "rank": 8,
+      "fullName": "Accio-org/SkyCUA",
+      "owner": "Accio-org",
+      "repo": "SkyCUA",
+      "description": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "githubUrl": "https://github.com/Accio-org/SkyCUA",
+      "trendshiftUrl": "https://trendshift.io/repositories/440829",
+      "language": "Python",
+      "topics": [
+        "AI agent"
+      ],
+      "dateCreated": "2026-12-30T15:14:54Z"
+    },
+    {
+      "rank": 9,
+      "fullName": "opensetlabs/openset-llm",
+      "owner": "opensetlabs",
+      "repo": "openset-llm",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "githubUrl": "https://github.com/opensetlabs/openset-llm",
+      "trendshiftUrl": "https://trendshift.io/repositories/378802",
+      "language": "Python",
+      "topics": [
+        "LLM inference"
+      ],
+      "dateCreated": "2026-11-13T12:45:59Z"
+    },
+    {
+      "rank": 10,
+      "fullName": "iagoesteevezz/toysRust",
+      "owner": "iagoesteevezz",
+      "repo": "toysRust",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "githubUrl": "https://github.com/iagoesteevezz/toysRust",
+      "trendshiftUrl": "https://trendshift.io/repositories/440772",
+      "language": "Rust",
+      "topics": [],
+      "dateCreated": "2026-12-27T13:01:40Z"
+    }
+  ]
+}
